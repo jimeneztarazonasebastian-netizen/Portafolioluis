@@ -1929,8 +1929,9 @@ html.tj-rev-ready [data-tj-rev].tj-in > div{ opacity:1; transform:none; }
   opacity:0; transition:opacity .6s ease;
 }
 #tj-bus.on{ opacity:1 }
-/* No hay sitio en pantallas estrechas o bajas: se oculta del todo. */
-@media (max-width:1180px), (max-height:600px){ #tj-bus{ display:none } }
+/* En portatiles con escalado (alto util ~450-620px) se compacta para no chocar con el nav; solo se oculta si es muy estrecha o muy baja. */
+@media (max-height:620px){ #tj-bus{ transform:translateY(-50%) scale(.82); transform-origin:left center } }
+@media (max-width:1180px), (max-height:440px){ #tj-bus{ display:none } }
 
 #tj-bus .pad{ pointer-events:auto; cursor:pointer }
 #tj-bus .halo{ opacity:0; transition:opacity .3s ease }
