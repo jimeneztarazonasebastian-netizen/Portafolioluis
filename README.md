@@ -1,6 +1,6 @@
 # Portafolio — Luis Santiago Tarazona Jiménez
 
-Sitio estático de una sola página. Todo (imágenes, fuentes, estilos) está dentro de `index.html`.
+Sitio estático de una sola página. Todo (imágenes, fuentes, estilos) está dentro de `index.html`, junto con un bloque HTML semántico estático y metadatos JSON-LD para buscadores y lectores sin JavaScript.
 
 ## Publicar en Vercel
 
@@ -34,4 +34,7 @@ la del template.
 En Vercel → Settings → Domains → Add. Si compras un dominio (ej. luissantiago.dev), apuntas los DNS que Vercel te indique.
 
 ## Actualizar el sitio
-Los cambios se hacen en el diseño original y se vuelve a exportar este `index.html`.
+1. Extraer la plantilla editable desde `index.html`: `node tools/template.mjs extract`
+2. Editar `src/template.html` (contenido y diccionario `ES_EN`).
+3. Validar y reempaquetar en `index.html`: `node tools/template.mjs pack`
+4. Regenerar el HTML estático SEO y JSON-LD en `index.html`: `node tools/prerender.mjs`
