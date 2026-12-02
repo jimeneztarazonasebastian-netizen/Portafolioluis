@@ -1,0 +1,3158 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ingeniero de Sistemas UIS (grado: dic. 2026) · Desarrollador de Software Full-Stack y Automatización. Software en producción: IA empresarial con RAG y citas verificadas, POS offline, apps Flutter, Shopify y automatización con Python y OCR.">
+<title>Luis Santiago Tarazona Jiménez — Desarrollador de Software</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="bb31e80f-588d-409c-95ed-e7439da53337"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<!-- Aqui habia dos <link rel="preconnect"> a fonts.googleapis.com y
+     fonts.gstatic.com. No servian para nada: las fuentes van empaquetadas
+     dentro de este mismo fichero (los @font-face de abajo apuntan a ids del
+     bundle, no a Google). Lo unico que hacian era abrir una conexion TLS a
+     Google en cada visita y entregarle la IP y el user-agent de quien entra.
+     Fuera: la pagina ya no habla con ningun tercero. -->
+<style>/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("441fe46f-2529-4ce1-9d68-6a8a86c1f198") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("bf083434-0227-499d-91bc-3f0a499c9b2b") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("0e9fe123-3188-4f1b-8545-23b867af7b59") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("014e1900-2369-46d4-9b48-d9c258b55bb6") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("2235949a-d41e-4e16-a7a1-b4bc5fe8460b") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("bb2fd4a4-7401-4a14-936b-2251fe87f73e") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("441fe46f-2529-4ce1-9d68-6a8a86c1f198") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("bf083434-0227-499d-91bc-3f0a499c9b2b") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("0e9fe123-3188-4f1b-8545-23b867af7b59") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("014e1900-2369-46d4-9b48-d9c258b55bb6") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("2235949a-d41e-4e16-a7a1-b4bc5fe8460b") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("bb2fd4a4-7401-4a14-936b-2251fe87f73e") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("441fe46f-2529-4ce1-9d68-6a8a86c1f198") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("bf083434-0227-499d-91bc-3f0a499c9b2b") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("0e9fe123-3188-4f1b-8545-23b867af7b59") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("014e1900-2369-46d4-9b48-d9c258b55bb6") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("2235949a-d41e-4e16-a7a1-b4bc5fe8460b") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("bb2fd4a4-7401-4a14-936b-2251fe87f73e") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Space Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("5fe135d2-ccb2-40c0-b181-8ad68bf4fd3d") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Space Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("445c7285-b878-4ca4-a6d3-3ba7df95c344") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Space Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("30ac40fc-2b23-4b09-af6d-bc74c7f1082f") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Space Mono';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("bade1a66-400f-4cc0-ac49-05455dba4d4e") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Space Mono';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("8d5e6c56-d5fb-488e-a15d-f9466c58f3f3") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Space Mono';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("c95916da-3183-41e0-a50d-4af63ab27a4a") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* greek */
+@font-face {
+  font-family: 'Syne';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("2f6a5745-c51e-4880-a89c-3fd27dfc7cd8") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Syne';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("49b9d221-4485-4b33-b0be-a75f57e61bf5") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Syne';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("5bd0eb4e-c798-433c-b6f1-5445a874e210") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* greek */
+@font-face {
+  font-family: 'Syne';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("2f6a5745-c51e-4880-a89c-3fd27dfc7cd8") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Syne';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("49b9d221-4485-4b33-b0be-a75f57e61bf5") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Syne';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("5bd0eb4e-c798-433c-b6f1-5445a874e210") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* greek */
+@font-face {
+  font-family: 'Syne';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("2f6a5745-c51e-4880-a89c-3fd27dfc7cd8") format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Syne';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("49b9d221-4485-4b33-b0be-a75f57e61bf5") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Syne';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("5bd0eb4e-c798-433c-b6f1-5445a874e210") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+  body { margin: 0; background: oklch(0.15 0.02 240); }
+  * { box-sizing: border-box; }
+  a { color: oklch(0.78 0.15 195); text-decoration: none; }
+  a:hover { color: oklch(0.85 0.16 195); text-decoration: underline; }
+  ::selection { background: oklch(0.78 0.15 195 / 0.35); }
+</style>
+</helmet>
+
+<!-- ===== Idioma: espanol / ingles =====
+     La pagina se escribe en espanol y este modulo la pasa al ingles a nivel de
+     nodo de texto, con un diccionario. No hay dos copias del contenido que
+     mantener: si cambia un texto en espanol y no se actualiza aqui, ese texto
+     simplemente se queda en espanol en la version inglesa, no se rompe nada.
+
+     Va lo primero del <body> a proposito. El cargador del bundle mete la
+     pagina entera de golpe (DOMParser + replaceWith) antes de ejecutar los
+     scripts, asi que cuando corre este el arbol ya esta completo y se traduce
+     todo antes de que se ejecute la intro. Lo que llega despues (re-render de
+     <x-dc>, etiquetas del bus, chapas de los carruseles) lo recoge un
+     MutationObserver, cuyos callbacks corren antes del siguiente pintado.
+
+     ?lang=en en la URL abre la version inglesa: es el enlace para mandarle a
+     un reclutador de fuera. La eleccion se recuerda en localStorage. ===== -->
+<style>
+[data-tj-lang]{
+  display:inline-flex; align-items:center; gap:2px; padding:3px;
+  border:1px solid oklch(0.32 0.02 240); border-radius:999px; background:oklch(0.13 0.02 245);
+}
+[data-tj-lang] button{
+  font-family:'Space Mono',monospace; font-size:12px; letter-spacing:.08em; line-height:1;
+  padding:6px 10px; border:0; border-radius:999px; background:transparent;
+  color:oklch(0.62 0.02 240); cursor:pointer; transition:background .25s ease, color .25s ease;
+}
+[data-tj-lang] button:hover{ color:oklch(0.92 0.01 240); }
+[data-tj-lang] button:focus-visible{ outline:2px solid oklch(0.78 0.15 195); outline-offset:2px; }
+html[lang="es"] [data-tj-lang] [data-lang="es"],
+html[lang="en"] [data-tj-lang] [data-lang="en"]{ background:oklch(0.78 0.15 195); color:oklch(0.16 0.03 240); }
+@media (prefers-reduced-motion:reduce){ [data-tj-lang] button{ transition:none; } }
+/* El menu tiene que caber en una fila. Entre 601 y 1150 px no cabe con los
+   ocho elementos, y se esconden los dos enlaces menos usados: a esas
+   secciones se sigue llegando haciendo scroll y desde el bus lateral. */
+@media (min-width:601px) and (max-width:1150px){
+  nav a[href="#proceso"], nav a[href="#stack"]{ display:none; }
+}
+/* En el movil el menu fijo llegaba a 234px: el nombre, dos filas de enlaces,
+   el idioma y el boton, tapando un tercio de la pantalla todo el rato. Queda
+   una sola fila con el idioma y el boton de escribir. El nombre ya esta en
+   grande justo debajo, y a las secciones se llega bajando. */
+@media (max-width:600px){
+  nav a[href^="#"]{ display:none; }
+  nav > div{ padding-top:10px !important; padding-bottom:10px !important; }
+  nav > div > div{ width:100%; justify-content:space-between; }
+}
+</style>
+<script>
+(function(){
+  var ES_EN = {
+    /* navegacion */
+    "Servicios": "Services",
+    "Experiencia": "Experience",
+    "Proyectos": "Projects",
+    "Cómo trabajo": "How I work",
+    "Cuéntame tu proyecto": "Tell me about your project",
+    "Escríbeme": "Message me",
+
+    /* portada */
+    "ABIERTO A OPORTUNIDADES LABORALES Y PROYECTOS": "OPEN TO JOB OPPORTUNITIES AND PROJECTS",
+    "DESARROLLADOR DE SOFTWARE": "SOFTWARE DEVELOPER",
+    "Ingeniería de Sistemas · UIS · Estudios finalizados · Grado: dic. 2026": "Systems Engineering · UIS · Coursework completed · Graduation: Dec 2026",
+    "Construyo soluciones de software que automatizan procesos, optimizan operaciones y generan impacto real en empresas.": "I build software that automates processes, streamlines operations and makes a real difference for businesses.",
+    "Descargar hoja de vida": "Download CV",
+    "Ver proyectos": "See projects",
+    "Respondo el mismo día · Disponible para vinculación laboral o proyectos": "I reply the same day · Available for full-time roles or projects",
+    "Convertimos ideas en soluciones digitales, creando páginas web, portafolios virtuales, plataformas empresariales y aplicaciones personalizadas con la calidad y profesionalismo que tu proyecto merece.": "We turn ideas into digital solutions: websites, online portfolios, business platforms and custom applications, built with the quality and professionalism your project deserves.",
+    "¡Transformo problemas de negocio en soluciones de software inteligentes!": "I turn business problems into smart software solutions!",
+
+    /* servicios */
+    "SERVICIOS": "SERVICES",
+    "Qué hago": "What I do",
+    "Desarrollo Multiplataforma": "Cross-platform Development",
+    "Apps nativas para iOS, Android y Web desde un solo código base con Flutter.": "Native apps for iOS, Android and the web from a single Flutter codebase.",
+    "Reducción de costos hasta 60%": "Up to 60% lower costs",
+    "Automatización Inteligente": "Intelligent Automation",
+    "Bots RPA y pipelines OCR que eliminan tareas manuales repetitivas.": "RPA bots and OCR pipelines that eliminate repetitive manual work.",
+    "Ahorro de +90% en tiempo operativo": "90%+ savings in operating time",
+    "Software Empresarial": "Business Software",
+    "Sistemas POS, ERP y gestión offline-first adaptados a tu operación.": "POS, ERP and offline-first management systems tailored to your operation.",
+    "Funciona sin internet": "Works without internet",
+    "Consultoría Técnica": "Technical Consulting",
+    "Arquitectura, stack tecnológico y estrategia de producto para startups y empresas.": "Architecture, tech stack and product strategy for startups and companies.",
+    "Decisiones informadas desde el día 1": "Informed decisions from day one",
+    "Páginas Web": "Websites",
+    "Sitios corporativos, landing pages y portafolios a medida, rápidos y adaptados a móvil.": "Custom corporate sites, landing pages and portfolios: fast and mobile-ready.",
+    "Tu negocio en línea": "Your business online",
+
+    /* experiencia */
+    "EXPERIENCIA": "EXPERIENCE",
+    "Dónde lo he hecho": "Where I've done it",
+    "Ene 2025 — Dic 2025": "Jan 2025 — Dec 2025",
+    "Bucaramanga · Presencial": "Bucaramanga · On-site",
+    "Auxiliar Técnico · Desarrollo y automatización": "Technical Assistant · Development and automation",
+    "Universidad Industrial de Santander · Dirección de Investigación y Extensión, Facultad de Ingenierías Fisicomecánicas (DIEF)": "Universidad Industrial de Santander · Directorate of Research and Extension, School of Physical-Mechanical Engineering (DIEF)",
+    "Automaticé la generación de reportes académicos con un bot en Python y OCR. El proceso dejó de digitarse a mano:": "I automated academic report generation with a Python and OCR bot. The process stopped being typed in by hand:",
+    "más del 90 % menos tiempo": "over 90% less time",
+    ", capacidad para más de 500 documentos diarios y 98,5 % de precisión en la extracción.": ", capacity for more than 500 documents a day and 98.5% extraction accuracy.",
+    "Soporte técnico a usuarios y equipos de la dependencia durante los dos semestres académicos.": "Technical support for the department's staff and equipment across both academic semesters.",
+    "Gestión y organización de información, elaboración de reportes y acompañamiento a las actividades administrativas y académicas del área.": "Information management, report preparation and support for the area's administrative and academic work.",
+    "Ene 2025 — Actualidad": "Jan 2025 — Present",
+    "Bucaramanga · Independiente": "Bucaramanga · Freelance",
+    "Desarrollador de Software": "Software Developer",
+    "Proyectos para clientes": "Client projects",
+    "Cuatro productos desplegados": "Four products in production",
+    "para negocios reales: POS de escritorio offline (DrogueríaPlus), app multiplataforma para taller mecánico (Taller JP Racing), e-commerce migrado de WooCommerce a Shopify Liquid (Mónaco) y PWA offline-first para comercio local (BarrioYa).": "for real businesses: an offline desktop POS (DrogueríaPlus), a cross-platform auto repair shop app (Taller JP Racing), a WooCommerce-to-Shopify Liquid store (Mónaco), and an offline-first local commerce PWA (BarrioYa).",
+    "Ciclo completo en cada uno: levantamiento de requerimientos, desarrollo, despliegue, capacitación al equipo y soporte después de la entrega.": "The full cycle on each one: requirements gathering, development, deployment, team training and post-delivery support.",
+    "La tecnología la elige el problema: PHP Desktop y SQLite3 donde no hay internet, Flutter y Supabase donde hay que sincronizar entre dispositivos, Shopify Liquid y Meta Pixel para e-commerce, JavaScript con service workers donde tiene que funcionar sin señal.": "The problem picks the technology: PHP Desktop and SQLite3 where there's no internet, Flutter and Supabase where devices need to stay in sync, Shopify Liquid and Meta Pixel for e-commerce, JavaScript with service workers where it has to work without signal.",
+    "Antes de dedicarme al software": "Before software",
+    "Mensajero y cobrador en Mango Fruit (2022): entregas y recaudo. Propuse mejoras al proceso que elevaron la satisfacción del cliente.": "Courier and collections at Mango Fruit (2022): deliveries and payment collection. I proposed process improvements that raised customer satisfaction.",
+    "Mesero en Pizzería Mutis y Restaurante Rapi Nelu (2021 · 2015-2016): atención al público y trabajo en equipo.": "Waiter at Pizzería Mutis and Restaurante Rapi Nelu (2021 · 2015-2016): customer service and teamwork.",
+
+    /* proyectos */
+    "PROYECTOS": "PROJECTS",
+    "Lo que he construido": "What I've built",
+    "EN PRODUCCIÓN · DESDE 2025": "IN PRODUCTION · SINCE 2025",
+    "EN PRODUCCIÓN · DESDE 2026": "IN PRODUCTION · SINCE 2026",
+    "EN LÍNEA · DESDE 2025": "LIVE · SINCE 2025",
+    "EN DESARROLLO · 2026": "IN DEVELOPMENT · 2026",
+    "Plataforma multi-tenant de consulta documental con IA y citas verificadas": "Multi-tenant AI document query platform with verified citations",
+    "Pruebas CI": "CI tests",
+    "Alucinaciones": "Hallucinations",
+    "Abstención correcta": "Correct abstention",
+    "RAG (búsqueda híbrida)": "RAG (hybrid search)",
+    "Los asistentes de IA empresariales suelen alucinar o responder sin respaldo verificable en documentos internos.": "Enterprise AI assistants often hallucinate or answer without verifiable backing in internal documents.",
+    "Plataforma multi-tenant con búsqueda híbrida (vectorial y léxica) y validación programática de citas en código: si la cita no existe en el fragmento recuperado, la respuesta no se sirve.": "Multi-tenant platform with hybrid search (vector and lexical) and programmatic citation validation in code: if the quote does not exist in the retrieved chunk, the answer is not served.",
+    "En su suite de evaluación propia (14 casos, 5 sin respuesta en el corpus) logra 100% de abstención correcta y 0% de alucinaciones, respaldada por 415 pruebas automatizadas con CI.": "In its own evaluation suite (14 cases, 5 unanswerable in the corpus) it achieves 100% correct abstention and 0% hallucinations, backed by 415 automated CI tests.",
+    "Para organizaciones que requieren respuestas auditables sobre documentos internos": "For organizations that need auditable answers from internal documents",
+    "rag-pipeline · aislamiento multi-tenant": "rag-pipeline · multi-tenant isolation",
+    "SUITE EVAL · 14/14 PASS": "EVAL SUITE · 14/14 PASS",
+    "01 · BÚSQUEDA HÍBRIDA": "01 · HYBRID SEARCH",
+    "Recuperación vectorial (pgvector) + léxica aislada por tenant sobre documentos internos.": "Tenant-isolated vector (pgvector) + lexical retrieval across internal documents.",
+    "02 · VALIDACIÓN PROGRAMÁTICA DE CITAS": "02 · PROGRAMMATIC CITATION CHECK",
+    "El código comprueba que la cita literal exista dentro del fragmento recuperado antes de entregar la respuesta.": "Code verifies the verbatim quote exists inside the retrieved chunk before serving the answer.",
+    "CITA VERIFICADA": "VERIFIED CITATION",
+    "9/9 casos respondidos con respaldo exacto · 0% alucinaciones": "9/9 cases answered with exact backing · 0% hallucinations",
+    "SIN RESPALDO EN CORPUS": "NO CORPUS BACKING",
+    "5/5 abstención correcta · bloquea respuesta sin sustento": "5/5 correct abstention · blocks unsupported answers",
+    "Node.js · PostgreSQL + pgvector · Docker · 415 pruebas automatizadas en CI": "Node.js · PostgreSQL + pgvector · Docker · 415 automated CI tests",
+    "Automatización OCR para reportes académicos": "OCR automation for academic reports",
+    "Reducción tiempo": "Time saved",
+    "Documentos/día": "Documents/day",
+    "Precisión OCR": "OCR accuracy",
+    "EL PROBLEMA": "THE PROBLEM",
+    "El personal invertía horas leyendo documentos escaneados y digitando información manualmente en Excel, aumentando el riesgo de errores.": "Staff spent hours reading scanned documents and typing the data into Excel by hand, with a high risk of errors.",
+    "LA SOLUCIÓN": "THE SOLUTION",
+    "Desarrollé un bot de automatización que extrae automáticamente la información mediante OCR y genera los reportes sin intervención manual.": "I built an automation bot that extracts the information with OCR and generates the reports with no manual work.",
+    "EL RESULTADO": "THE RESULT",
+    "Lo que tomaba horas de digitación se entrega en minutos, sin errores de transcripción y con el equipo dedicado a otras tareas.": "What took hours of typing is delivered in minutes, with no transcription errors and the team free for other work.",
+    "Para áreas administrativas con alto volumen de documentos": "For administrative teams with a high volume of documents",
+    "SALIDA REAL · DATOS DE EJEMPLO": "REAL OUTPUT · SAMPLE DATA",
+    "Sistema POS Offline para Farmacias": "Offline POS system for pharmacies",
+    "Instalación": "Setup",
+    "En DrogueríaPlus (Bucaramanga), depender de internet o de computadores modernos para facturar ponía en riesgo la atención diaria: cuando fallaba la conexión, las ventas se detenían y el cuadre se retrasaba.": "At DrogueríaPlus (Bucaramanga), relying on the internet or modern PCs to bill customers put daily service at risk: when the connection dropped, sales stopped and closing the register fell behind.",
+    "Desarrollé con PHP Desktop, SQLite3 y JavaScript un POS de escritorio 100% offline con facturación, inventario con alertas de stock y vencimientos, Kardex, cierre de caja, reportes y respaldos, optimizado para correr en equipos antiguos.": "I built a 100% offline desktop POS with PHP Desktop, SQLite3, and JavaScript featuring billing, inventory with low-stock and expiration alerts, Kardex, cash-register closing, reports, and backups, optimized for older computers.",
+    "Se instala en menos de 5 minutos y opera a diario en producción en DrogueríaPlus aunque se caiga la conexión, manteniendo el inventario y la caja al día.": "It installs in under 5 minutes and runs daily in production at DrogueríaPlus even when the internet drops, keeping inventory and cash balances up to date.",
+    "Cliente real: DrogueríaPlus, Bucaramanga · Equipos antiguos sin internet": "Real client: DrogueríaPlus, Bucaramanga · Older PCs without internet",
+    "APP REAL EN USO": "REAL APP IN USE",
+    "Plataforma de gestión para talleres mecánicos": "Management platform for auto repair shops",
+    "Gestión de talleres": "Workshop management",
+    "Inventario": "Inventory",
+    "Diagnóstico": "Diagnostics",
+    "En Taller JP Racing llevaban órdenes de trabajo, repuestos y diagnósticos en cuadernos y hojas de cálculo, generando pérdida de información y reprocesos entre mecánicos y administración.": "At Taller JP Racing, work orders, spare parts, and diagnostics were tracked in notebooks and spreadsheets, causing lost records and rework between mechanics and management.",
+    "Construí con Flutter, Dart y Supabase una aplicación multiplataforma que centraliza órdenes de trabajo, inventario de repuestos y diagnósticos sincronizados en tiempo real entre varios dispositivos, usando IA y OCR para reducir digitación repetitiva.": "I built a cross-platform app with Flutter, Dart, and Supabase that centralizes work orders, spare-parts inventory, and diagnostics synced in real time across multiple devices, using AI and OCR to reduce repetitive typing.",
+    "Taller JP Racing reemplazó cuadernos y hojas de cálculo por un flujo único sincronizado en tiempo real para todo el equipo.": "Taller JP Racing replaced notebooks and spreadsheets with a single workflow synced in real time for the entire team.",
+    "Cliente real: Taller JP Racing · Sincronización multi-dispositivo": "Real client: Taller JP Racing · Multi-device real-time sync",
+    "APP REAL · DATOS DE EJEMPLO": "REAL APP · SAMPLE DATA",
+    "Progressive Web App para comercio local": "Progressive Web App for local businesses",
+    "Muchos pequeños comercios no cuentan con una aplicación propia porque el desarrollo suele ser costoso y depende de conexión permanente.": "Many small businesses don't have their own app because development is usually expensive and depends on a constant connection.",
+    "Desarrollé una Progressive Web App con JavaScript, service workers, mapas interactivos (Leaflet), Chart.js y GSAP que permite consultar productos sin conexión y ofrece una experiencia tipo app sin desarrollo nativo, con despliegue continuo en Vercel.": "I built a Progressive Web App with JavaScript, service workers, interactive maps (Leaflet), Chart.js, and GSAP that lets customers browse products offline with a native-like app experience and continuous deployment on Vercel.",
+    "Los comercios del barrio tienen su propio canal digital sin pagar el costo de una app nativa.": "Neighborhood businesses get their own digital channel without paying for a native app.",
+    "Para comercios locales que venden por WhatsApp": "For local businesses that sell over WhatsApp",
+    "VER EL SITIO ↗": "VISIT THE SITE ↗",
+    "VER EL CÓDIGO ↗": "VIEW THE CODE ↗",
+    "Catálogo web para tienda de ropa deportiva": "Web catalog for a sportswear store",
+    "Categorías": "Categories",
+    "8 días": "8 days",
+    "Para cambios": "For exchanges",
+    "Datos de tarjeta": "Card details handled",
+    "La tienda vendía por WhatsApp sin un catálogo que el cliente pudiera mirar antes de escribir: tocaba mandar fotos una por una y repetir tallas y precios en cada conversación.": "The store sold over WhatsApp with no catalog customers could browse before writing in: staff had to send photos one by one and repeat sizes and prices in every chat.",
+    "Ejecuté la migración desde WooCommerce a Shopify desarrollando un tema propio en Liquid sobre Dawn e integrando Meta Pixel: catálogo con tallas, precios y stock sincronizado con el inventario de la tienda física, y pedidos por WhatsApp sin pasarela ni datos de tarjeta.": "I executed the migration from WooCommerce to Shopify by building a custom Liquid theme on Dawn and integrating Meta Pixel: a catalog with sizes, prices, and stock synced with the physical store inventory, and WhatsApp checkout with no payment gateway or card details.",
+    "El cliente llega al chat sabiendo qué quiere y en qué talla, y la tienda deja de repetir la misma información en cada conversación.": "Customers arrive in the chat knowing what they want and in which size, and the store stops repeating the same information in every conversation.",
+    "Para tiendas físicas que venden por WhatsApp": "For brick-and-mortar stores that sell over WhatsApp",
+
+    /* dentro del OCR */
+    "DENTRO DEL OCR": "INSIDE THE OCR",
+    "Cómo lee un certificado": "How it reads a certificate",
+    "Esto es la salida real de tesseract sobre el certificado del paso 1, con su basura incluida. Elige un campo de la derecha y se enciende el trozo del que sale.": "This is tesseract's real output on the certificate from step 1, noise included. Pick a field on the right and the fragment it comes from lights up.",
+    "menos tiempo que digitando a mano": "less time than typing by hand",
+    "documentos al día de capacidad": "documents a day of capacity",
+    "de precisión en la extracción": "extraction accuracy",
+    "tesseract · salida cruda": "tesseract · raw output",
+    "1411 caracteres": "1,411 characters",
+    "campos extraídos · elige uno": "extracted fields · pick one",
+    "AUTOR": "AUTHOR",
+    "COAUTORES": "CO-AUTHORS",
+    "TÍTULO": "TITLE",
+    "EVENTO": "EVENT",
+    "FECHA / LUGAR": "DATE / PLACE",
+    "12–14 nov 2025 · Cartagena, Bolívar, Colombia": "Nov 12–14, 2025 · Cartagena, Bolívar, Colombia",
+    "RUIDO DESCARTADO": "DISCARDED NOISE",
+    "2 renglones que no son texto": "2 lines that aren't text",
+    "LA REGLA QUE LO PESCA": "THE RULE THAT CATCHES IT",
+    "Aparece dos veces: en la frase de certificación y tras la etiqueta": "It appears twice: in the certification sentence and after the form's",
+    "del formulario. El extractor se queda con la del formulario y usa la otra para comprobar que coinciden; si no coinciden, el documento se marca para revisión.": "label. The extractor keeps the form's version and uses the other one to check they match; if they don't, the document is flagged for review.",
+    "Todo lo que sigue a": "Everything after",
+    ", partido por punto y coma. De ahí salen dos nombres que, con el autor, dan los": ", split on semicolons. That yields two names which, together with the author, make the",
+    "3 autores": "3 authors",
+    "entre los que se reparte el puntaje.": "who share the score.",
+    "También aparece dos veces. La del formulario gana porque viene sin cortes; la de la frase de certificación queda de respaldo por si el OCR parte la línea.": "It also appears twice. The form's version wins because it comes through unbroken; the one in the certification sentence is a fallback in case the OCR splits the line.",
+    "Se toma el nombre largo del congreso, no el acrónimo": "It takes the congress's full name, not the acronym",
+    "del encabezado: el formato oficial pide el nombre completo.": "in the header: the official form requires the full name.",
+    "Un patrón de cuatro dígitos, guion y tres dígitos más un dígito o X, buscado cerca de la palabra ISSN. Es el campo más fácil y el que más vale: sin ISSN el criterio de visibilidad no suma.": "A pattern of four digits, a hyphen and three digits plus a digit or X, searched for near the word ISSN. It's the easiest field and the most valuable: without an ISSN, the visibility criterion scores nothing.",
+    "Un solo renglón da ciudad, departamento, país y el rango de fechas. Se normaliza a": "A single line gives city, department, country and the date range. It's normalized to",
+    "para que la plantilla lo lea como fecha y no como texto.": "so the template reads it as a date, not as text.",
+    "Eran una línea horizontal y un sello del certificado. Tesseract intenta leerlos igual y devuelve letras sueltas. Se descartan los renglones sin palabras reconocibles, antes de que los extractores toquen nada.": "They were a horizontal rule and a stamp on the certificate. Tesseract tries to read them anyway and returns stray letters. Lines with no recognizable words are dropped before the extractors touch anything.",
+    "Ejemplo reproducible con datos ficticios. El OCR, las reglas y el Excel son los del proyecto.": "Reproducible example with fictional data. The OCR, the rules and the Excel file are the project's own.",
+
+    /* como trabajo */
+    "CÓMO TRABAJO": "HOW I WORK",
+    "De la idea a la entrega": "From idea to delivery",
+    "Conversamos": "We talk",
+    "Entiendo tu operación y el problema real antes de proponer cualquier tecnología.": "I understand your operation and the real problem before proposing any technology.",
+    "Propuesta a medida": "A tailored proposal",
+    "Alcance, tecnología y tiempo de entrega por escrito. Cada proyecto se cotiza según lo que necesitas, sin paquetes cerrados.": "Scope, technology and delivery time in writing. Every project is quoted on what you need, with no fixed packages.",
+    "Desarrollo por entregas": "Iterative delivery",
+    "Ves avances funcionales durante el proceso, no solo al final. Ajustamos sobre la marcha.": "You see working progress along the way, not just at the end. We adjust as we go.",
+    "Entrega y acompañamiento": "Handover and support",
+    "Instalación, capacitación al equipo y soporte después de poner el sistema en marcha.": "Installation, team training and support after the system goes live.",
+
+    /* testimonios */
+    "CLIENTES": "CLIENTS",
+    "Lo que dicen del trabajo": "What they say about the work",
+    "Antes, cada vez que se caía el internet dejábamos de facturar y la gente se iba a otra droguería. Con FarmaLite seguimos vendiendo igual y al cerrar el día las cuentas cuadran solas.": "Before, every time the internet went down we stopped billing and people went to another drugstore. With FarmaLite we keep selling as usual, and at closing time the books balance on their own.",
+    "CLAUDIA OSORIO · DUEÑA · DROGUERÍAPLUS": "CLAUDIA OSORIO · OWNER · DROGUERÍAPLUS",
+    "Teníamos personal digitando documentos escaneados durante horas y siempre aparecían errores. Ahora los reportes se generan el mismo día y ese tiempo lo dedicamos a lo académico.": "We had staff typing up scanned documents for hours and there were always errors. Now reports are generated the same day, and we spend that time on academic work.",
+    "LUZ MARINA · DIRECTORA DIEF · UIS": "LUZ MARINA · DIRECTOR, DIEF · UIS",
+    "Manejábamos las órdenes en cuadernos y siempre se perdía algo. Hoy sé en qué va cada carro y qué repuestos tengo sin levantarme del escritorio.": "We kept work orders in notebooks and something always got lost. Now I know where every vehicle stands and which parts I have without leaving my desk.",
+    "JOAN PARADA · DUEÑO · TALLER JP RACING": "JOAN PARADA · OWNER · TALLER JP RACING",
+
+    /* stack y formacion */
+    "STACK TECNOLÓGICO": "TECH STACK",
+    "Herramientas que uso": "Tools I use",
+    "LENGUAJES": "LANGUAGES",
+    "FRONTEND Y MÓVIL": "FRONTEND & MOBILE",
+    "BACKEND Y WEB": "BACKEND & WEB",
+    "Node.js · APIs REST · PWA · Service Workers": "Node.js · REST APIs · PWA · Service Workers",
+    "BASES DE DATOS": "DATABASES",
+    "IA Y RAG": "AI & RAG",
+    "RAG / búsqueda híbrida · Citas verificadas · OCR": "RAG / hybrid search · Verified citations · OCR",
+    "AUTOMATIZACIÓN": "AUTOMATION",
+    "DEVOPS Y CLOUD": "DEVOPS & CLOUD",
+    "FORMACIÓN Y CERTIFICACIONES": "EDUCATION & CERTIFICATIONS",
+    "Ingeniería de Sistemas · Universidad Industrial de Santander (UIS)": "Systems Engineering · Universidad Industrial de Santander (UIS)",
+    "2020 – Dic. 2026 · Estudios finalizados · Grado: 17 de diciembre de 2026": "2020 – Dec 2026 · Coursework completed · Graduation: December 17, 2026",
+    "Trabajo de grado sustentado (4.6/5.0): Arquitecturas de Software Auto-Evolutivas Basadas en Modelos de Lenguaje y Retroalimentación en Producción": "Defended thesis (4.6/5.0): Self-Evolving Software Architectures Based on Language Models and Production Feedback",
+    "Introducción a la Ciberseguridad (mayo 2025)": "Introduction to Cybersecurity (May 2025)",
+    "Networking Basics (noviembre 2024)": "Networking Basics (November 2024)",
+    "Idiomas: Español (nativo) · Inglés intermedio (B1–B2)": "Languages: Spanish (native) · English intermediate (B1–B2)",
+
+    /* contacto */
+    "Trabajemos juntos": "Let's work together",
+    "Construyamos la próxima solución tecnológica.": "Let's build the next tech solution.",
+    "Cuéntame el problema y te propongo cómo resolverlo.": "Tell me the problem and I'll propose how to solve it.",
+    "Escríbeme por WhatsApp": "Message me on WhatsApp",
+    "Enviar correo": "Send an email",
+    "Cuéntame qué necesitas y te envío una propuesta con alcance, tiempo y cotización personalizada.": "Tell me what you need and I'll send you a proposal with scope, timeline and a custom quote.",
+    "CORREO": "EMAIL",
+
+    /* textos que ponen otros scripts: cursor de enlaces y bus lateral */
+    "VER SITIO": "VISIT SITE",
+    "INICIO": "HOME",
+    "PROCESO": "PROCESS",
+    "CONTACTO": "CONTACT"
+  };
+
+  var ALT_ES_EN = {
+    "Automatización OCR para UIS DIEF": "OCR automation for UIS DIEF",
+    "FarmaLite - Panel de administración": "FarmaLite - Admin panel",
+    "Mecanix - Órdenes de taller": "Mecanix - Workshop orders",
+    "Monaco - Catalogo web para tienda de ropa deportiva": "Monaco - Web catalog for a sportswear store"
+  };
+
+  var TITULO = {
+    es: "Luis Santiago Tarazona Jiménez — Desarrollador de Software",
+    en: "Luis Santiago Tarazona Jiménez — Software Developer"
+  };
+
+  function invertir(d){ var o = {}; for(var k in d) o[d[k]] = k; return o; }
+  var DIC = { en: ES_EN, es: invertir(ES_EN) };
+  var ALT = { en: ALT_ES_EN, es: invertir(ALT_ES_EN) };
+
+  var lang = 'es';
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    if(q === 'en' || q === 'es'){ lang = q; localStorage.setItem('tj-lang', q); }
+    else {
+      var guardado = localStorage.getItem('tj-lang');
+      if(guardado === 'en' || guardado === 'es') lang = guardado;
+    }
+  } catch(e){}
+
+  var SALTAR = 'script,style,pre,[data-i18n-skip]';
+
+  function nodo(n, dic){
+    var p = n.parentElement;
+    if(!p || p.closest(SALTAR)) return;
+    var v = n.nodeValue, t = v.replace(/\s+/g, ' ').trim();
+    if(!t) return;
+    var r = dic[t];
+    if(r === undefined) return;
+    // se conservan los blancos de los bordes: son los que separan este trozo
+    // de un <span> vecino dentro de la misma frase
+    var nuevo = v.match(/^\s*/)[0] + r + v.match(/\s*$/)[0];
+    if(nuevo !== v) n.nodeValue = nuevo;
+  }
+
+  function traducir(raiz, hacia){
+    var dic = DIC[hacia], alt = ALT[hacia];
+    if(raiz.nodeType === 3){ nodo(raiz, dic); return; }
+    if(raiz.nodeType !== 1) return;
+    var w = document.createTreeWalker(raiz, NodeFilter.SHOW_TEXT, null), n, lista = [];
+    while((n = w.nextNode())) lista.push(n);
+    for(var i = 0; i < lista.length; i++) nodo(lista[i], dic);
+    var imgs = raiz.querySelectorAll ? raiz.querySelectorAll('[alt]') : [];
+    for(var j = 0; j < imgs.length; j++){
+      var a = alt[imgs[j].getAttribute('alt')];
+      if(a !== undefined) imgs[j].setAttribute('alt', a);
+    }
+    // Enlaces que cambian de destino con el idioma, como la hoja de vida:
+    // llevan los dos en data-href-es y data-href-en, y aqui se elige.
+    var ls = [].slice.call(raiz.querySelectorAll ? raiz.querySelectorAll('[data-href-en]') : []);
+    if(raiz.matches && raiz.matches('[data-href-en]')) ls.push(raiz);
+    for(var q = 0; q < ls.length; q++){
+      var destino = ls[q].getAttribute(hacia === 'en' ? 'data-href-en' : 'data-href-es');
+      if(destino && ls[q].getAttribute('href') !== destino) ls[q].setAttribute('href', destino);
+    }
+  }
+
+  function marcar(){
+    document.documentElement.lang = lang;
+    // solo si cambia: asignar document.title reemplaza el nodo de <title>, y
+    // eso es una mutacion childList que volveria a despertar al observador
+    if(document.title !== TITULO[lang]) document.title = TITULO[lang];
+    var bs = document.querySelectorAll('[data-tj-lang] [data-lang]');
+    for(var i = 0; i < bs.length; i++){
+      bs[i].setAttribute('aria-pressed', bs[i].getAttribute('data-lang') === lang ? 'true' : 'false');
+    }
+  }
+
+  function aplicar(){ traducir(document.body, lang); marcar(); }
+
+  if(lang === 'en') traducir(document.body, 'en');
+  marcar();
+
+  // En espanol no hay nada que hacer: todo lo que llega viene del template,
+  // que esta en espanol. En ingles se traduce cada nodo que entra. Cambiar
+  // nodeValue es characterData y no childList, asi que no se realimenta.
+  new MutationObserver(function(ms){
+    if(lang !== 'en') return;
+    var tocaMarcar = false;
+    for(var i = 0; i < ms.length; i++){
+      var ns = ms[i].addedNodes;
+      for(var j = 0; j < ns.length; j++){
+        traducir(ns[j], 'en');
+        if(ns[j].nodeType === 1 && (ns[j].matches('[data-tj-lang]') || ns[j].querySelector('[data-tj-lang]'))) tocaMarcar = true;
+      }
+    }
+    if(tocaMarcar) marcar();
+  }).observe(document.documentElement, { childList:true, subtree:true });
+
+  document.addEventListener('click', function(e){
+    var b = e.target && e.target.closest ? e.target.closest('[data-tj-lang] [data-lang]') : null;
+    if(!b) return;
+    var nuevo = b.getAttribute('data-lang');
+    if(nuevo === lang) return;
+    lang = nuevo;
+    try { localStorage.setItem('tj-lang', lang); } catch(err){}
+    // la URL se queda con ?lang=en para que copiarla desde la barra sirva
+    try {
+      var u = new URL(location.href);
+      if(lang === 'en') u.searchParams.set('lang', 'en'); else u.searchParams.delete('lang');
+      history.replaceState(history.state, '', u.toString());
+    } catch(err){}
+    aplicar();
+    // un contador que estaba a mitad al cambiar restaura su texto al acabar,
+    // en el idioma de antes: se repasa cuando ya han terminado todos
+    setTimeout(aplicar, 1300);
+    document.dispatchEvent(new CustomEvent('tj-lang', { detail: lang }));
+  });
+})();
+</script>
+<!-- ===== fin idioma ===== -->
+
+<div style="width:100%; background:oklch(0.15 0.02 240); color:oklch(0.96 0.01 240); font-family:'IBM Plex Sans',sans-serif; overflow-x:hidden;">
+
+  
+
+  <!-- NAV -->
+  <nav style="position:sticky; top:0; z-index:50; background:oklch(0.15 0.02 240 / 0.88); backdrop-filter:blur(12px); border-bottom:1px solid oklch(0.26 0.02 240);">
+    <div style="max-width:1160px; margin:0 auto; padding:16px 40px; display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap;">
+      <a href="#top" style="font-family:'Syne',sans-serif; font-weight:700; font-size:16px; color:oklch(0.96 0.01 240);">Luis Santiago Tarazona Jiménez</a>
+      <div style="display:flex; align-items:center; gap:22px; flex-wrap:wrap;">
+        <a href="#servicios" style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.72 0.02 240);" style-hover="color:oklch(0.96 0.01 240)">Servicios</a>
+        <a href="#experiencia" style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.72 0.02 240);" style-hover="color:oklch(0.96 0.01 240)">Experiencia</a>
+        <a href="#proyectos" style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.72 0.02 240);" style-hover="color:oklch(0.96 0.01 240)">Proyectos</a>
+        <a href="#ocr" style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.72 0.02 240);" style-hover="color:oklch(0.96 0.01 240)">OCR</a>
+        <a href="#proceso" style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.72 0.02 240);" style-hover="color:oklch(0.96 0.01 240)">Cómo trabajo</a>
+        <a href="#stack" style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.72 0.02 240);" style-hover="color:oklch(0.96 0.01 240)">Stack</a>
+        <div data-tj-lang data-i18n-skip role="group" aria-label="Idioma · Language"><button type="button" data-lang="es" aria-pressed="true" title="Ver en español">ES</button><button type="button" data-lang="en" aria-pressed="false" title="View in English">EN</button></div>
+        <a data-tj-mag href="https://wa.me/573046279171" target="_blank" rel="noopener noreferrer" style="font-family:'Space Mono',monospace; font-size:13px; padding:9px 18px; border-radius:8px; background:oklch(0.78 0.15 195); color:oklch(0.18 0.03 240); text-decoration:none;" style-hover="background:oklch(0.85 0.16 195)">Escríbeme</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="top" style="max-width:1160px; margin:0 auto; padding:100px 40px 90px; display:flex; align-items:center; gap:64px; flex-wrap:wrap;">
+    <div style="flex:1 1 480px; min-width:320px;">
+      <div style="display:inline-flex; align-items:center; gap:8px; padding:6px 14px; border:1px solid oklch(0.4 0.03 150); border-radius:999px; margin-bottom:28px;">
+        <span style="width:7px; height:7px; border-radius:50%; background:oklch(0.78 0.15 150); box-shadow:0 0 8px oklch(0.78 0.15 150);"></span>
+        <span style="font-family:'Space Mono',monospace; font-size:12px; letter-spacing:0.04em; color:oklch(0.85 0.1 150);">ABIERTO A OPORTUNIDADES LABORALES Y PROYECTOS</span>
+      </div>
+      <div style="font-family:'Space Mono',monospace; font-size:13px; letter-spacing:0.12em; color:oklch(0.78 0.15 195); margin-bottom:6px;">DESARROLLADOR DE SOFTWARE</div>
+      <div data-tj-formacion style="font-family:'Space Mono',monospace; font-size:12px; letter-spacing:0.04em; color:oklch(0.68 0.02 240); margin-bottom:16px;">Ingeniería de Sistemas · UIS · Estudios finalizados · Grado: dic. 2026</div>
+      <h1 data-tj-name style="font-family:'Syne',sans-serif; font-weight:800; font-size:56px; line-height:1.05; margin:0 0 24px;">Luis Santiago Tarazona Jiménez</h1>
+      <div data-tj-type data-i18n-skip aria-hidden="true" style="font-family:'Space Mono',monospace; font-size:15px; color:oklch(0.78 0.15 150); margin:-6px 0 26px; min-height:24px;"><span style="color:oklch(0.5 0.02 240);">&gt;&nbsp;</span><span data-tj-type-txt>automatización con OCR</span><span class="tj-caret"></span></div>
+      <p style="font-size:19px; line-height:1.6; color:oklch(0.72 0.02 240); max-width:520px; margin:0 0 32px;">Construyo soluciones de software que automatizan procesos, optimizan operaciones y generan impacto real en empresas.</p>
+      <div style="display:flex; flex-wrap:wrap; gap:10px;">
+        <span style="font-family:'Space Mono',monospace; font-size:12px; padding:7px 14px; border:1px solid oklch(0.32 0.02 240); border-radius:6px; color:oklch(0.78 0.02 240);">Flutter</span>
+        <span style="font-family:'Space Mono',monospace; font-size:12px; padding:7px 14px; border:1px solid oklch(0.32 0.02 240); border-radius:6px; color:oklch(0.78 0.02 240);">Python</span>
+        <span style="font-family:'Space Mono',monospace; font-size:12px; padding:7px 14px; border:1px solid oklch(0.32 0.02 240); border-radius:6px; color:oklch(0.78 0.02 240);">PHP</span>
+        <span style="font-family:'Space Mono',monospace; font-size:12px; padding:7px 14px; border:1px solid oklch(0.32 0.02 240); border-radius:6px; color:oklch(0.78 0.02 240);">Supabase</span>
+        <span style="font-family:'Space Mono',monospace; font-size:12px; padding:7px 14px; border:1px solid oklch(0.32 0.02 240); border-radius:6px; color:oklch(0.78 0.02 240);">SQLite</span>
+        <span style="font-family:'Space Mono',monospace; font-size:12px; padding:7px 14px; border:1px solid oklch(0.32 0.02 240); border-radius:6px; color:oklch(0.78 0.02 240);">OCR</span>
+        <span style="font-family:'Space Mono',monospace; font-size:12px; padding:7px 14px; border:1px solid oklch(0.32 0.02 240); border-radius:6px; color:oklch(0.78 0.02 240);">RAG</span>
+        <span style="font-family:'Space Mono',monospace; font-size:12px; padding:7px 14px; border:1px solid oklch(0.32 0.02 240); border-radius:6px; color:oklch(0.78 0.02 240);">Automation</span>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:14px; margin-top:36px;">
+        <a data-tj-mag href="/CV_Luis_Santiago_Tarazona_ES.pdf" data-href-es="/CV_Luis_Santiago_Tarazona_ES.pdf" data-href-en="/CV_Luis_Santiago_Tarazona_EN.pdf" download target="_blank" rel="noopener noreferrer" style="font-size:15px; font-weight:600; padding:14px 26px; border-radius:10px; background:oklch(0.78 0.15 195); color:oklch(0.18 0.03 240); text-decoration:none;" style-hover="background:oklch(0.85 0.16 195); text-decoration:none">Descargar hoja de vida</a>
+        <a data-tj-mag href="#proyectos" style="font-size:15px; font-weight:600; padding:14px 26px; border-radius:10px; border:1px solid oklch(0.35 0.02 240); color:oklch(0.9 0.01 240); text-decoration:none;" style-hover="border-color:oklch(0.6 0.05 195); text-decoration:none">Ver proyectos</a>
+        <a data-tj-mag href="https://wa.me/573046279171" target="_blank" rel="noopener noreferrer" style="font-size:15px; font-weight:600; padding:14px 26px; border-radius:10px; border:1px solid oklch(0.5 0.08 195); color:oklch(0.9 0.01 240); text-decoration:none;" style-hover="border-color:oklch(0.78 0.15 195); text-decoration:none">Cuéntame tu proyecto</a>
+      </div>
+      <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240); margin-top:16px;">Respondo el mismo día · Disponible para vinculación laboral o proyectos</div>
+    </div>
+    <div style="flex:0 0 340px;">
+      <div data-tj-foto style="width:340px; height:400px; border-radius:20px; overflow:hidden; border:1px solid oklch(0.35 0.03 195); box-shadow:0 0 60px oklch(0.5 0.15 195 / 0.18);">
+        <img src="5f7487c1-5341-4d71-b7af-e36bbf452353" alt="Luis Santiago Tarazona Jiménez" style="width:100%; height:100%; object-fit:cover; display:block;">
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO STATEMENT -->
+  <section style="max-width:840px; margin:0 auto; padding:60px 40px 120px; text-align:center;">
+    <p style="font-family:'Syne',sans-serif; font-weight:600; font-size:28px; line-height:1.5; color:oklch(0.88 0.01 240); margin:0 0 20px;">Convertimos ideas en soluciones digitales, creando páginas web, portafolios virtuales, plataformas empresariales y aplicaciones personalizadas con la calidad y profesionalismo que tu proyecto merece.</p>
+    <p style="font-family:'Syne',sans-serif; font-weight:700; font-size:28px; line-height:1.5; color:oklch(0.78 0.15 195); margin:0;">¡Transformo problemas de negocio en soluciones de software inteligentes!</p>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" style="background:oklch(0.18 0.02 240); border-top:1px solid oklch(0.28 0.02 240); border-bottom:1px solid oklch(0.28 0.02 240);">
+    <div style="max-width:1160px; margin:0 auto; padding:110px 40px;">
+      <div style="font-family:'Space Mono',monospace; font-size:13px; letter-spacing:0.12em; color:oklch(0.78 0.15 195); margin-bottom:14px;">SERVICIOS</div>
+      <h2 style="font-family:'Syne',sans-serif; font-weight:700; font-size:38px; margin:0 0 56px;">Qué hago</h2>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1px; background:oklch(0.28 0.02 240); border:1px solid oklch(0.28 0.02 240);">
+        <div style="background:oklch(0.18 0.02 240); padding:32px;">
+          <h3 style="font-family:'Syne',sans-serif; font-weight:700; font-size:20px; margin:0 0 12px;">Desarrollo Multiplataforma</h3>
+          <p style="font-size:15px; line-height:1.6; color:oklch(0.68 0.02 240); margin:0 0 24px;">Apps nativas para iOS, Android y Web desde un solo código base con Flutter.</p>
+          <div style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.78 0.15 150);">Reducción de costos hasta 60%</div>
+        </div>
+        <div style="background:oklch(0.18 0.02 240); padding:32px;">
+          <h3 style="font-family:'Syne',sans-serif; font-weight:700; font-size:20px; margin:0 0 12px;">Automatización Inteligente</h3>
+          <p style="font-size:15px; line-height:1.6; color:oklch(0.68 0.02 240); margin:0 0 24px;">Bots RPA y pipelines OCR que eliminan tareas manuales repetitivas.</p>
+          <div style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.78 0.15 150);">Ahorro de +90% en tiempo operativo</div>
+        </div>
+        <div style="background:oklch(0.18 0.02 240); padding:32px;">
+          <h3 style="font-family:'Syne',sans-serif; font-weight:700; font-size:20px; margin:0 0 12px;">Software Empresarial</h3>
+          <p style="font-size:15px; line-height:1.6; color:oklch(0.68 0.02 240); margin:0 0 24px;">Sistemas POS, ERP y gestión offline-first adaptados a tu operación.</p>
+          <div style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.78 0.15 150);">Funciona sin internet</div>
+        </div>
+        <div style="background:oklch(0.18 0.02 240); padding:32px;">
+          <h3 style="font-family:'Syne',sans-serif; font-weight:700; font-size:20px; margin:0 0 12px;">Consultoría Técnica</h3>
+          <p style="font-size:15px; line-height:1.6; color:oklch(0.68 0.02 240); margin:0 0 24px;">Arquitectura, stack tecnológico y estrategia de producto para startups y empresas.</p>
+          <div style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.78 0.15 150);">Decisiones informadas desde el día 1</div>
+        </div>
+        <div style="background:oklch(0.18 0.02 240); padding:32px; grid-column:1 / -1;">
+          <h3 style="font-family:'Syne',sans-serif; font-weight:700; font-size:20px; margin:0 0 12px;">Páginas Web</h3>
+          <p style="font-size:15px; line-height:1.6; color:oklch(0.68 0.02 240); margin:0 0 24px;">Sitios corporativos, landing pages y portafolios a medida, rápidos y adaptados a móvil.</p>
+          <div style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.78 0.15 150);">Tu negocio en línea</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCIA -->
+  <!-- Va antes de PROYECTOS a proposito: primero donde se hizo el trabajo y
+       cuando, y despues las piezas. El primer empleo es de donde sale el
+       proyecto de OCR que abre la seccion siguiente, asi que leido en este
+       orden el carrusel ya llega con contexto.
+       Cada fila lleva data-tj-rev con dos hijos <div>, que es justo lo que
+       espera el revelado por scroll que ya existe: el hijo 1 entra desde la
+       izquierda y el 2 desde la derecha. Sin JS nuevo. -->
+  <section id="experiencia" style="max-width:1160px; margin:0 auto; padding:120px 40px 20px;">
+    <div style="font-family:'Space Mono',monospace; font-size:13px; letter-spacing:0.12em; color:oklch(0.78 0.15 195); margin-bottom:14px;">EXPERIENCIA</div>
+    <h2 style="font-family:'Syne',sans-serif; font-weight:700; font-size:38px; margin:0 0 70px;">Dónde lo he hecho</h2>
+
+    <!-- UIS · DIEF -->
+    <div data-tj-rev style="display:flex; gap:40px; flex-wrap:wrap; margin-bottom:64px;">
+      <div style="flex:0 0 200px; min-width:200px;">
+        <div style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.78 0.15 150); margin-bottom:8px;">Ene 2025 — Dic 2025</div>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240); line-height:1.5;">Bucaramanga · Presencial</div>
+      </div>
+      <div style="flex:1 1 420px; min-width:280px; border-left:1px solid oklch(0.28 0.02 240); padding-left:28px;">
+        <h3 style="font-family:'Syne',sans-serif; font-weight:700; font-size:22px; margin:0 0 8px;">Auxiliar Técnico · Desarrollo y automatización</h3>
+        <div style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.78 0.15 195); margin-bottom:20px; line-height:1.5;">Universidad Industrial de Santander · Dirección de Investigación y Extensión, Facultad de Ingenierías Fisicomecánicas (DIEF)</div>
+        <ul style="margin:0; padding-left:20px; font-size:15px; line-height:1.7; color:oklch(0.72 0.02 240);">
+          <li style="margin-bottom:10px;">Automaticé la generación de reportes académicos con un bot en Python y OCR. El proceso dejó de digitarse a mano: <span style="color:oklch(0.88 0.01 240);">más del 90 % menos tiempo</span>, capacidad para más de 500 documentos diarios y 98,5 % de precisión en la extracción.</li>
+          <li style="margin-bottom:10px;">Soporte técnico a usuarios y equipos de la dependencia durante los dos semestres académicos.</li>
+          <li>Gestión y organización de información, elaboración de reportes y acompañamiento a las actividades administrativas y académicas del área.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Proyectos para clientes -->
+    <div data-tj-rev style="display:flex; gap:40px; flex-wrap:wrap; margin-bottom:64px;">
+      <div style="flex:0 0 200px; min-width:200px;">
+        <div style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.78 0.15 150); margin-bottom:8px;">Ene 2025 — Actualidad</div>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240); line-height:1.5;">Bucaramanga · Independiente</div>
+      </div>
+      <div style="flex:1 1 420px; min-width:280px; border-left:1px solid oklch(0.28 0.02 240); padding-left:28px;">
+        <h3 style="font-family:'Syne',sans-serif; font-weight:700; font-size:22px; margin:0 0 8px;">Desarrollador de Software</h3>
+        <div style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.78 0.15 195); margin-bottom:20px; line-height:1.5;">Proyectos para clientes</div>
+        <ul style="margin:0; padding-left:20px; font-size:15px; line-height:1.7; color:oklch(0.72 0.02 240);">
+          <li style="margin-bottom:10px;"><span style="color:oklch(0.88 0.01 240);">Cuatro productos desplegados</span> para negocios reales: POS de escritorio offline (DrogueríaPlus), app multiplataforma para taller mecánico (Taller JP Racing), e-commerce migrado de WooCommerce a Shopify Liquid (Mónaco) y PWA offline-first para comercio local (BarrioYa).</li>
+          <li style="margin-bottom:10px;">Ciclo completo en cada uno: levantamiento de requerimientos, desarrollo, despliegue, capacitación al equipo y soporte después de la entrega.</li>
+          <li>La tecnología la elige el problema: PHP Desktop y SQLite3 donde no hay internet, Flutter y Supabase donde hay que sincronizar entre dispositivos, Shopify Liquid y Meta Pixel para e-commerce, JavaScript con service workers donde tiene que funcionar sin señal.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Antes del software. Se deja mas ligero a proposito: cuenta como
+         trayectoria y trato con el publico, no compite con lo tecnico. -->
+    <div data-tj-rev style="display:flex; gap:40px; flex-wrap:wrap;">
+      <div style="flex:0 0 200px; min-width:200px;">
+        <div style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.6 0.02 240); margin-bottom:8px;">2015 — 2022</div>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240); line-height:1.5;">Bucaramanga</div>
+      </div>
+      <div style="flex:1 1 420px; min-width:280px; border-left:1px solid oklch(0.28 0.02 240); padding-left:28px;">
+        <h3 style="font-family:'Syne',sans-serif; font-weight:700; font-size:18px; margin:0 0 14px; color:oklch(0.82 0.01 240);">Antes de dedicarme al software</h3>
+        <ul style="margin:0; padding-left:20px; font-size:14px; line-height:1.7; color:oklch(0.66 0.02 240);">
+          <li style="margin-bottom:8px;">Mensajero y cobrador en Mango Fruit (2022): entregas y recaudo. Propuse mejoras al proceso que elevaron la satisfacción del cliente.</li>
+          <li>Mesero en Pizzería Mutis y Restaurante Rapi Nelu (2021 · 2015-2016): atención al público y trabajo en equipo.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section id="proyectos" style="max-width:1160px; margin:0 auto; padding:120px 40px 40px;">
+    <div style="font-family:'Space Mono',monospace; font-size:13px; letter-spacing:0.12em; color:oklch(0.78 0.15 195); margin-bottom:14px;">PROYECTOS</div>
+    <h2 style="font-family:'Syne',sans-serif; font-weight:700; font-size:38px; margin:0 0 70px;">Lo que he construido</h2>
+
+    <!-- OCR UIS DIEF -->
+    <div data-tj-rev data-tj-img-izq style="display:flex; align-items:center; gap:56px; flex-wrap:wrap; margin-bottom:120px;">
+      <div style="flex:1 1 420px; min-width:300px;">
+        <!-- El nombre del proyecto y su estado comparten renglon. El estado va
+             mas pequeno y en gris para no robarle el sitio al nombre, y con un
+             punto verde delante que se lee de un vistazo como "esto esta vivo".
+             Se dice el año de arranque y no un rango cerrado porque ninguno de
+             estos productos esta terminado y archivado: siguen corriendo. -->
+        <div style="display:flex; align-items:baseline; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:10px;">
+          <div style="font-family:'Space Mono',monospace; font-size:13px; letter-spacing:0.1em; color:oklch(0.78 0.15 150);">UIS · DIEF</div>
+          <div style="font-family:'Space Mono',monospace; font-size:11px; letter-spacing:0.1em; color:oklch(0.62 0.02 240); white-space:nowrap;"><span style="display:inline-block; width:6px; height:6px; border-radius:50%; background:oklch(0.78 0.15 150); margin-right:7px; vertical-align:middle;"></span>EN PRODUCCIÓN · DESDE 2025</div>
+        </div>
+        <h3 style="font-family:'Syne',sans-serif; font-weight:700; font-size:26px; margin:0 0 18px;">Automatización OCR para reportes académicos</h3>
+        <div style="display:flex; gap:28px; flex-wrap:wrap; margin-bottom:22px;">
+          <div><div data-tj-num style="font-family:'Syne',sans-serif; font-weight:700; font-size:22px; color:oklch(0.78 0.15 195);">+90%</div><div style="font-size:13px; color:oklch(0.6 0.02 240);">Reducción tiempo</div></div>
+          <div><div data-tj-num style="font-family:'Syne',sans-serif; font-weight:700; font-size:22px; color:oklch(0.78 0.15 195);">500+</div><div style="font-size:13px; color:oklch(0.6 0.02 240);">Documentos/día</div></div>
+          <div><div data-tj-num style="font-family:'Syne',sans-serif; font-weight:700; font-size:22px; color:oklch(0.78 0.15 195);">98.5%</div><div style="font-size:13px; color:oklch(0.6 0.02 240);">Precisión OCR</div></div>
+        </div>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240); margin-bottom:6px;">EL PROBLEMA</div>
+        <p style="font-size:15px; line-height:1.6; color:oklch(0.72 0.02 240); margin:0 0 18px;">El personal invertía horas leyendo documentos escaneados y digitando información manualmente en Excel, aumentando el riesgo de errores.</p>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240); margin-bottom:6px;">LA SOLUCIÓN</div>
+        <p style="font-size:15px; line-height:1.6; color:oklch(0.72 0.02 240); margin:0 0 18px;">Desarrollé un bot de automatización que extrae automáticamente la información mediante OCR y genera los reportes sin intervención manual.</p>
+        <div style="border-top:1px solid oklch(0.28 0.02 240); padding-top:18px;">
+          <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.78 0.15 150); margin-bottom:6px;">EL RESULTADO</div>
+          <p style="font-size:15px; line-height:1.6; color:oklch(0.88 0.01 240); margin:0 0 14px;">Lo que tomaba horas de digitación se entrega en minutos, sin errores de transcripción y con el equipo dedicado a otras tareas.</p>
+          <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240);">Para áreas administrativas con alto volumen de documentos</div>
+        </div>
+      </div>
+      <div data-tj-tilt style="flex:1 1 460px; min-width:320px; border-radius:16px; overflow:hidden; border:1px solid oklch(0.3 0.02 240);">
+        <img src="7fd922b7-3b9b-4aac-a936-0841eff37a64" alt="Automatización OCR para UIS DIEF" style="width:100%; height:340px; object-fit:cover; display:block;">
+      </div>
+    </div>
+
+    <!-- Enterprise AI OS -->
+    <div data-tj-rev style="display:flex; align-items:center; gap:56px; flex-wrap:wrap-reverse; margin-bottom:120px;">
+      <div style="flex:1 1 420px; min-width:300px;">
+        <div style="display:flex; align-items:baseline; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:10px;">
+          <div style="font-family:'Space Mono',monospace; font-size:13px; letter-spacing:0.1em; color:oklch(0.78 0.15 150);">ENTERPRISE AI OS</div>
+          <div style="font-family:'Space Mono',monospace; font-size:11px; letter-spacing:0.1em; color:oklch(0.62 0.02 240); white-space:nowrap;"><span style="display:inline-block; width:6px; height:6px; border-radius:50%; background:oklch(0.78 0.15 195); margin-right:7px; vertical-align:middle;"></span>EN DESARROLLO · 2026</div>
+        </div>
+        <h3 style="font-family:'Syne',sans-serif; font-weight:700; font-size:26px; margin:0 0 18px;">Plataforma multi-tenant de consulta documental con IA y citas verificadas</h3>
+        <div style="display:flex; gap:28px; flex-wrap:wrap; margin-bottom:18px;">
+          <div><div data-tj-num style="font-family:'Syne',sans-serif; font-weight:700; font-size:22px; color:oklch(0.78 0.15 195);">415</div><div style="font-size:13px; color:oklch(0.6 0.02 240);">Pruebas CI</div></div>
+          <div><div data-tj-num style="font-family:'Syne',sans-serif; font-weight:700; font-size:22px; color:oklch(0.78 0.15 195);">0%</div><div style="font-size:13px; color:oklch(0.6 0.02 240);">Alucinaciones</div></div>
+          <div><div data-tj-num style="font-family:'Syne',sans-serif; font-weight:700; font-size:22px; color:oklch(0.78 0.15 195);">100%</div><div style="font-size:13px; color:oklch(0.6 0.02 240);">Abstención correcta</div></div>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:22px;">
+          <span style="font-family:'Space Mono',monospace; font-size:12px; padding:5px 12px; border:1px solid oklch(0.32 0.02 240); border-radius:6px; color:oklch(0.7 0.02 240);">Node.js</span>
+          <span style="font-family:'Space Mono',monospace; font-size:12px; padding:5px 12px; border:1px solid oklch(0.32 0.02 240); border-radius:6px; color:oklch(0.7 0.02 240);">PostgreSQL + pgvector</span>
+          <span style="font-family:'Space Mono',monospace; font-size:12px; padding:5px 12px; border:1px solid oklch(0.32 0.02 240); border-radius:6px; color:oklch(0.7 0.02 240);">Docker</span>
+          <span style="font-family:'Space Mono',monospace; font-size:12px; padding:5px 12px; border:1px solid oklch(0.32 0.02 240); border-radius:6px; color:oklch(0.7 0.02 240);">RAG (búsqueda híbrida)</span>
+        </div>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240); margin-bottom:6px;">EL PROBLEMA</div>
+        <p style="font-size:15px; line-height:1.6; color:oklch(0.72 0.02 240); margin:0 0 18px;">Los asistentes de IA empresariales suelen alucinar o responder sin respaldo verificable en documentos internos.</p>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240); margin-bottom:6px;">LA SOLUCIÓN</div>
+        <p style="font-size:15px; line-height:1.6; color:oklch(0.72 0.02 240); margin:0 0 18px;">Plataforma multi-tenant con búsqueda híbrida (vectorial y léxica) y validación programática de citas en código: si la cita no existe en el fragmento recuperado, la respuesta no se sirve.</p>
+        <div style="border-top:1px solid oklch(0.28 0.02 240); padding-top:18px;">
+          <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.78 0.15 150); margin-bottom:6px;">EL RESULTADO</div>
+          <p style="font-size:15px; line-height:1.6; color:oklch(0.88 0.01 240); margin:0 0 14px;">En su suite de evaluación propia (14 casos, 5 sin respuesta en el corpus) logra 100% de abstención correcta y 0% de alucinaciones, respaldada por 415 pruebas automatizadas con CI.</p>
+          <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240);">Para organizaciones que requieren respuestas auditables sobre documentos internos</div>
+          <a class="tj-ver" href="https://github.com/Santiago17tj/Bot-ia-para-empresas-con-CRM" target="_blank" rel="noopener noreferrer">VER EL CÓDIGO ↗</a>
+        </div>
+      </div>
+      <div data-tj-tilt style="flex:1 1 460px; min-width:320px; border-radius:16px; overflow:hidden; border:1px solid oklch(0.3 0.02 240); background:oklch(0.14 0.02 245);">
+        <div style="padding:12px 18px; border-bottom:1px solid oklch(0.24 0.02 240); display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; background:oklch(0.12 0.02 245);">
+          <span style="font-family:'Space Mono',monospace; font-size:11px; color:oklch(0.68 0.02 240);">rag-pipeline · aislamiento multi-tenant</span>
+          <span style="font-family:'Space Mono',monospace; font-size:11px; color:oklch(0.78 0.15 150);">SUITE EVAL · 14/14 PASS</span>
+        </div>
+        <div style="padding:20px; display:flex; flex-direction:column; gap:12px;">
+          <div style="border:1px solid oklch(0.26 0.02 240); border-radius:10px; padding:12px 14px; background:oklch(0.16 0.02 245);">
+            <div style="font-family:'Space Mono',monospace; font-size:11px; letter-spacing:0.06em; color:oklch(0.78 0.15 195); margin-bottom:6px;">01 · BÚSQUEDA HÍBRIDA</div>
+            <div style="font-size:14px; line-height:1.5; color:oklch(0.78 0.02 240);">Recuperación vectorial (pgvector) + léxica aislada por tenant sobre documentos internos.</div>
+          </div>
+          <div style="border:1px solid oklch(0.26 0.02 240); border-radius:10px; padding:12px 14px; background:oklch(0.16 0.02 245);">
+            <div style="font-family:'Space Mono',monospace; font-size:11px; letter-spacing:0.06em; color:oklch(0.78 0.15 195); margin-bottom:6px;">02 · VALIDACIÓN PROGRAMÁTICA DE CITAS</div>
+            <div style="font-size:14px; line-height:1.5; color:oklch(0.78 0.02 240);">El código comprueba que la cita literal exista dentro del fragmento recuperado antes de entregar la respuesta.</div>
+          </div>
+          <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(175px,1fr)); gap:12px;">
+            <div style="border:1px solid oklch(0.38 0.08 150); background:oklch(0.18 0.03 155 / 0.35); border-radius:10px; padding:12px 14px;">
+              <div style="font-family:'Space Mono',monospace; font-size:11px; color:oklch(0.82 0.14 150); margin-bottom:6px;">CITA VERIFICADA</div>
+              <div style="font-size:13px; line-height:1.45; color:oklch(0.88 0.01 240);">9/9 casos respondidos con respaldo exacto · 0% alucinaciones</div>
+            </div>
+            <div style="border:1px solid oklch(0.38 0.08 195); background:oklch(0.18 0.03 200 / 0.35); border-radius:10px; padding:12px 14px;">
+              <div style="font-family:'Space Mono',monospace; font-size:11px; color:oklch(0.82 0.14 195); margin-bottom:6px;">SIN RESPALDO EN CORPUS</div>
+              <div style="font-size:13px; line-height:1.45; color:oklch(0.88 0.01 240);">5/5 abstención correcta · bloquea respuesta sin sustento</div>
+            </div>
+          </div>
+        </div>
+        <div style="padding:11px 18px; border-top:1px solid oklch(0.24 0.02 240); font-family:'Space Mono',monospace; font-size:11px; color:oklch(0.6 0.02 240);">Node.js · PostgreSQL + pgvector · Docker · 415 pruebas automatizadas en CI</div>
+      </div>
+    </div>
+
+    <!-- FarmaLite -->
+    <div data-tj-rev data-tj-img-izq style="display:flex; align-items:center; gap:56px; flex-wrap:wrap; margin-bottom:120px;">
+      <div style="flex:1 1 420px; min-width:300px;">
+        <div style="display:flex; align-items:baseline; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:10px;">
+          <div style="font-family:'Space Mono',monospace; font-size:13px; letter-spacing:0.1em; color:oklch(0.78 0.15 150);">FARMALITE · DROGUERÍAPLUS</div>
+          <div style="font-family:'Space Mono',monospace; font-size:11px; letter-spacing:0.1em; color:oklch(0.62 0.02 240); white-space:nowrap;"><span style="display:inline-block; width:6px; height:6px; border-radius:50%; background:oklch(0.78 0.15 150); margin-right:7px; vertical-align:middle;"></span>EN PRODUCCIÓN · DESDE 2026</div>
+        </div>
+        <h3 style="font-family:'Syne',sans-serif; font-weight:700; font-size:26px; margin:0 0 18px;">Sistema POS Offline para Farmacias</h3>
+        <div style="display:flex; gap:24px; margin-bottom:22px; flex-wrap:wrap;">
+          <div><div data-tj-num style="font-family:'Syne',sans-serif; font-weight:700; font-size:22px; color:oklch(0.78 0.15 195);">100%</div><div style="font-size:13px; color:oklch(0.6 0.02 240);">Offline</div></div>
+          <div><div data-tj-num style="font-family:'Syne',sans-serif; font-weight:700; font-size:22px; color:oklch(0.78 0.15 195);">&lt;5 min</div><div style="font-size:13px; color:oklch(0.6 0.02 240);">Instalación</div></div>
+        </div>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240); margin-bottom:6px;">EL PROBLEMA</div>
+        <p style="font-size:15px; line-height:1.6; color:oklch(0.72 0.02 240); margin:0 0 18px;">En DrogueríaPlus (Bucaramanga), depender de internet o de computadores modernos para facturar ponía en riesgo la atención diaria: cuando fallaba la conexión, las ventas se detenían y el cuadre se retrasaba.</p>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240); margin-bottom:6px;">LA SOLUCIÓN</div>
+        <p style="font-size:15px; line-height:1.6; color:oklch(0.72 0.02 240); margin:0 0 18px;">Desarrollé con PHP Desktop, SQLite3 y JavaScript un POS de escritorio 100% offline con facturación, inventario con alertas de stock y vencimientos, Kardex, cierre de caja, reportes y respaldos, optimizado para correr en equipos antiguos.</p>
+        <div style="border-top:1px solid oklch(0.28 0.02 240); padding-top:18px;">
+          <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.78 0.15 150); margin-bottom:6px;">EL RESULTADO</div>
+          <p style="font-size:15px; line-height:1.6; color:oklch(0.88 0.01 240); margin:0 0 14px;">Se instala en menos de 5 minutos y opera a diario en producción en DrogueríaPlus aunque se caiga la conexión, manteniendo el inventario y la caja al día.</p>
+          <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240);">Cliente real: DrogueríaPlus, Bucaramanga · Equipos antiguos sin internet</div>
+        </div>
+      </div>
+      <div data-tj-tilt style="flex:1 1 460px; min-width:320px; border-radius:16px; overflow:hidden; border:1px solid oklch(0.3 0.02 240);">
+        <img src="c0e8d148-44ca-4009-9bf1-8660bbacf6a5" alt="FarmaLite - Panel de administración" style="width:100%; height:340px; object-fit:cover; object-position:top left; display:block;">
+      </div>
+    </div>
+
+    <!-- Mecanix -->
+    <div data-tj-rev style="display:flex; align-items:center; gap:56px; flex-wrap:wrap-reverse; margin-bottom:120px;">
+      <div style="flex:1 1 420px; min-width:300px;">
+        <div style="display:flex; align-items:baseline; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:10px;">
+          <div style="font-family:'Space Mono',monospace; font-size:13px; letter-spacing:0.1em; color:oklch(0.78 0.15 150);">MECANIX · TALLER JP RACING</div>
+          <div style="font-family:'Space Mono',monospace; font-size:11px; letter-spacing:0.1em; color:oklch(0.62 0.02 240); white-space:nowrap;"><span style="display:inline-block; width:6px; height:6px; border-radius:50%; background:oklch(0.78 0.15 150); margin-right:7px; vertical-align:middle;"></span>EN PRODUCCIÓN · DESDE 2026</div>
+        </div>
+        <h3 style="font-family:'Syne',sans-serif; font-weight:700; font-size:26px; margin:0 0 18px;">Plataforma de gestión para talleres mecánicos</h3>
+        <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:22px;">
+          <span style="font-family:'Space Mono',monospace; font-size:12px; padding:5px 12px; border:1px solid oklch(0.32 0.02 240); border-radius:6px; color:oklch(0.7 0.02 240);">Gestión de talleres</span>
+          <span style="font-family:'Space Mono',monospace; font-size:12px; padding:5px 12px; border:1px solid oklch(0.32 0.02 240); border-radius:6px; color:oklch(0.7 0.02 240);">Inventario</span>
+          <span style="font-family:'Space Mono',monospace; font-size:12px; padding:5px 12px; border:1px solid oklch(0.32 0.02 240); border-radius:6px; color:oklch(0.7 0.02 240);">Diagnóstico</span>
+        </div>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240); margin-bottom:6px;">EL PROBLEMA</div>
+        <p style="font-size:15px; line-height:1.6; color:oklch(0.72 0.02 240); margin:0 0 18px;">En Taller JP Racing llevaban órdenes de trabajo, repuestos y diagnósticos en cuadernos y hojas de cálculo, generando pérdida de información y reprocesos entre mecánicos y administración.</p>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240); margin-bottom:6px;">LA SOLUCIÓN</div>
+        <p style="font-size:15px; line-height:1.6; color:oklch(0.72 0.02 240); margin:0 0 18px;">Construí con Flutter, Dart y Supabase una aplicación multiplataforma que centraliza órdenes de trabajo, inventario de repuestos y diagnósticos sincronizados en tiempo real entre varios dispositivos, usando IA y OCR para reducir digitación repetitiva.</p>
+        <div style="border-top:1px solid oklch(0.28 0.02 240); padding-top:18px;">
+          <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.78 0.15 150); margin-bottom:6px;">EL RESULTADO</div>
+          <p style="font-size:15px; line-height:1.6; color:oklch(0.88 0.01 240); margin:0 0 14px;">Taller JP Racing reemplazó cuadernos y hojas de cálculo por un flujo único sincronizado en tiempo real para todo el equipo.</p>
+          <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240);">Cliente real: Taller JP Racing · Sincronización multi-dispositivo</div>
+          <a class="tj-ver" href="https://github.com/Santiago17tj/JP-Racing-Base" target="_blank" rel="noopener noreferrer">VER EL CÓDIGO ↗</a>
+        </div>
+      </div>
+      <div data-tj-tilt style="flex:1 1 460px; min-width:320px; border-radius:16px; overflow:hidden; border:1px solid oklch(0.3 0.02 240); background:oklch(0.12 0.02 250); display:flex; justify-content:center; padding:24px 0;">
+        <img src="7411ab1c-2100-4cb3-91d3-35325a786f8d" alt="Mecanix - Órdenes de taller" style="height:420px; width:auto; max-width:100%; object-fit:contain; display:block; border-radius:8px;">
+      </div>
+    </div>
+
+    <!-- BarrioYa -->
+    <div data-tj-rev data-tj-img-izq style="display:flex; align-items:center; gap:56px; flex-wrap:wrap; margin-bottom:120px;">
+      <div style="flex:1 1 420px; min-width:300px;">
+        <!-- Este dice EN LINEA y no EN PRODUCCION a proposito. El texto de la
+             tarjeta plantea el problema de un sector ("muchos pequenos
+             comercios"), no el de un cliente concreto como los demas, y el
+             propio sitio habla de una "proxima expansion". Esta desplegado y se
+             puede visitar, que es lo que se afirma aqui y nada mas. -->
+        <div style="display:flex; align-items:baseline; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:10px;">
+          <div style="font-family:'Space Mono',monospace; font-size:13px; letter-spacing:0.1em; color:oklch(0.78 0.15 150);">BARRIOYA</div>
+          <div style="font-family:'Space Mono',monospace; font-size:11px; letter-spacing:0.1em; color:oklch(0.62 0.02 240); white-space:nowrap;"><span style="display:inline-block; width:6px; height:6px; border-radius:50%; background:oklch(0.78 0.15 150); margin-right:7px; vertical-align:middle;"></span>EN LÍNEA · DESDE 2025</div>
+        </div>
+        <h3 style="font-family:'Syne',sans-serif; font-weight:700; font-size:26px; margin:0 0 18px;">Progressive Web App para comercio local</h3>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240); margin-bottom:6px;">EL PROBLEMA</div>
+        <p style="font-size:15px; line-height:1.6; color:oklch(0.72 0.02 240); margin:0 0 18px;">Muchos pequeños comercios no cuentan con una aplicación propia porque el desarrollo suele ser costoso y depende de conexión permanente.</p>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240); margin-bottom:6px;">LA SOLUCIÓN</div>
+        <p style="font-size:15px; line-height:1.6; color:oklch(0.72 0.02 240); margin:0 0 18px;">Desarrollé una Progressive Web App con JavaScript, service workers, mapas interactivos (Leaflet), Chart.js y GSAP que permite consultar productos sin conexión y ofrece una experiencia tipo app sin desarrollo nativo, con despliegue continuo en Vercel.</p>
+        <div style="border-top:1px solid oklch(0.28 0.02 240); padding-top:18px;">
+          <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.78 0.15 150); margin-bottom:6px;">EL RESULTADO</div>
+          <p style="font-size:15px; line-height:1.6; color:oklch(0.88 0.01 240); margin:0 0 14px;">Los comercios del barrio tienen su propio canal digital sin pagar el costo de una app nativa.</p>
+          <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240);">Para comercios locales que venden por WhatsApp</div>
+          <a class="tj-ver" href="https://barrioya-theta.vercel.app/" target="_blank" rel="noopener noreferrer">VER EL SITIO ↗</a>
+        </div>
+      </div>
+      <div data-tj-tilt data-tj-visit="https://barrioya-theta.vercel.app/" style="flex:1 1 460px; min-width:320px; border-radius:16px; overflow:hidden; border:1px solid oklch(0.3 0.02 240);">
+        <img src="6afac7ff-54b8-47b9-80fd-abf61f4d5d02" alt="BarrioYa - Progressive Web App" style="width:100%; height:468px; object-fit:cover; object-position:top center; display:block;"><a class="tj-hit" href="https://barrioya-theta.vercel.app/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"></a>
+      </div>
+    </div>
+
+    <!-- Monaco -->
+    <div data-tj-rev style="display:flex; align-items:center; gap:56px; flex-wrap:wrap-reverse; margin-bottom:40px;">
+      <div style="flex:1 1 420px; min-width:300px;">
+        <div style="display:flex; align-items:baseline; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:10px;">
+          <div style="font-family:'Space Mono',monospace; font-size:13px; letter-spacing:0.1em; color:oklch(0.78 0.15 150);">MÓNACO</div>
+          <div style="font-family:'Space Mono',monospace; font-size:11px; letter-spacing:0.1em; color:oklch(0.62 0.02 240); white-space:nowrap;"><span style="display:inline-block; width:6px; height:6px; border-radius:50%; background:oklch(0.78 0.15 150); margin-right:7px; vertical-align:middle;"></span>EN PRODUCCIÓN · DESDE 2026</div>
+        </div>
+        <h3 style="font-family:'Syne',sans-serif; font-weight:700; font-size:26px; margin:0 0 18px;">Catálogo web para tienda de ropa deportiva</h3>
+        <div style="display:flex; gap:28px; flex-wrap:wrap; margin-bottom:20px;">
+          <div><div data-tj-num style="font-family:'Syne',sans-serif; font-weight:700; font-size:22px; color:oklch(0.78 0.15 195);">3</div><div style="font-family:'Space Mono',monospace; font-size:11px; color:oklch(0.6 0.02 240);">Categorías</div></div>
+          <div><div data-tj-num style="font-family:'Syne',sans-serif; font-weight:700; font-size:22px; color:oklch(0.78 0.15 195);">8 días</div><div style="font-family:'Space Mono',monospace; font-size:11px; color:oklch(0.6 0.02 240);">Para cambios</div></div>
+          <div><div data-tj-num style="font-family:'Syne',sans-serif; font-weight:700; font-size:22px; color:oklch(0.78 0.15 195);">0</div><div style="font-family:'Space Mono',monospace; font-size:11px; color:oklch(0.6 0.02 240);">Datos de tarjeta</div></div>
+        </div>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240); margin-bottom:6px;">EL PROBLEMA</div>
+        <p style="font-size:15px; line-height:1.6; color:oklch(0.72 0.02 240); margin:0 0 18px;">La tienda vendía por WhatsApp sin un catálogo que el cliente pudiera mirar antes de escribir: tocaba mandar fotos una por una y repetir tallas y precios en cada conversación.</p>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240); margin-bottom:6px;">LA SOLUCIÓN</div>
+        <p style="font-size:15px; line-height:1.6; color:oklch(0.72 0.02 240); margin:0 0 18px;">Ejecuté la migración desde WooCommerce a Shopify desarrollando un tema propio en Liquid sobre Dawn e integrando Meta Pixel: catálogo con tallas, precios y stock sincronizado con el inventario de la tienda física, y pedidos por WhatsApp sin pasarela ni datos de tarjeta.</p>
+        <div style="border-top:1px solid oklch(0.28 0.02 240); padding-top:18px;">
+          <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.78 0.15 150); margin-bottom:6px;">EL RESULTADO</div>
+          <p style="font-size:15px; line-height:1.6; color:oklch(0.88 0.01 240); margin:0 0 14px;">El cliente llega al chat sabiendo qué quiere y en qué talla, y la tienda deja de repetir la misma información en cada conversación.</p>
+          <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240);">Para tiendas físicas que venden por WhatsApp</div>
+          <a class="tj-ver" href="https://monaco-mauve.vercel.app/" target="_blank" rel="noopener noreferrer">VER EL SITIO ↗</a>
+        </div>
+      </div>
+      <div data-tj-tilt data-tj-visit="https://monaco-mauve.vercel.app/" style="flex:1 1 460px; min-width:320px; border-radius:16px; overflow:hidden; border:1px solid oklch(0.3 0.02 240);">
+        <img src="a3f1c7d2-9b4e-4c81-8f26-5d0e7a9b1c34" alt="Monaco - Catalogo web para tienda de ropa deportiva" style="width:100%; height:468px; object-fit:cover; object-position:top center; display:block;"><a class="tj-hit" href="https://monaco-mauve.vercel.app/" target="_blank" rel="noopener noreferrer" aria-hidden="true" tabindex="-1"></a>
+      </div>
+    </div>
+</section>
+
+  <!-- ===== DENTRO DEL OCR =====
+       El 90 %, los 500 documentos y el 98,5 % eran una frase en prosa. Aqui se
+       pueden tocar: se ensena la salida cruda de tesseract de la misma lamina
+       del carrusel y, al elegir un campo, se enciende el trozo exacto del texto
+       del que sale y se explica que regla lo pesco.
+
+       Todo el estado vive en un atributo (data-activo) del contenedor y el
+       resto lo hace el CSS. Asi el re-render de <x-dc> no rompe nada: como
+       mucho vuelve al campo por defecto. El JS son ocho lineas delegadas en
+       document, sin referencias guardadas a ningun nodo. ===== -->
+  <style>
+    [data-ocr] [data-ocr-src]{ border-radius:3px; padding:1px 3px; margin:0 -1px; transition:background .3s ease, color .3s ease; }
+    [data-ocr] [data-ocr-campo]{ cursor:pointer; text-align:left; width:100%; font:inherit; border:1px solid oklch(0.28 0.02 240); background:oklch(0.16 0.02 245); border-radius:10px; padding:12px 14px; transition:border-color .25s ease, background .25s ease; }
+    [data-ocr] [data-ocr-campo]:hover{ border-color:oklch(0.45 0.06 195); }
+    [data-ocr] [data-ocr-campo]:focus-visible{ outline:2px solid oklch(0.78 0.15 195); outline-offset:2px; }
+    [data-ocr] [data-ocr-regla]{ display:none; }
+
+    /* El resaltado lo enciende una clase que pone el JS en el propio tramo, y
+       no un selector descendiente de [data-activo] como el boton y la regla.
+       Da igual a efectos de pintado; se hace asi porque el JS ya tiene que
+       repintar cuando <x-dc> sustituye los nodos, y teniendo la funcion es mas
+       directo que la clase la ponga ella que repartir el estado en dos sitios. */
+    [data-ocr] [data-ocr-src="ruido"]{ color:oklch(0.42 0.02 240); }
+    [data-ocr] [data-ocr-src].ocr-on{
+      background:oklch(0.78 0.15 195 / 0.22); color:oklch(0.95 0.02 195);
+    }
+    /* el ruido se enciende en ambar: no alimenta nada, se descarta */
+    [data-ocr] [data-ocr-src="ruido"].ocr-on{
+      background:oklch(0.75 0.14 70 / 0.20); color:oklch(0.88 0.10 70);
+    }
+
+    [data-ocr][data-activo="autor"]     [data-ocr-campo="autor"],
+    [data-ocr][data-activo="coautores"] [data-ocr-campo="coautores"],
+    [data-ocr][data-activo="titulo"]    [data-ocr-campo="titulo"],
+    [data-ocr][data-activo="evento"]    [data-ocr-campo="evento"],
+    [data-ocr][data-activo="issn"]      [data-ocr-campo="issn"],
+    [data-ocr][data-activo="fecha"]     [data-ocr-campo="fecha"],
+    [data-ocr][data-activo="ruido"]     [data-ocr-campo="ruido"]{
+      border-color:oklch(0.78 0.15 195); background:oklch(0.20 0.03 200);
+    }
+
+    [data-ocr][data-activo="autor"]     [data-ocr-regla="autor"],
+    [data-ocr][data-activo="coautores"] [data-ocr-regla="coautores"],
+    [data-ocr][data-activo="titulo"]    [data-ocr-regla="titulo"],
+    [data-ocr][data-activo="evento"]    [data-ocr-regla="evento"],
+    [data-ocr][data-activo="issn"]      [data-ocr-regla="issn"],
+    [data-ocr][data-activo="fecha"]     [data-ocr-regla="fecha"],
+    [data-ocr][data-activo="ruido"]     [data-ocr-regla="ruido"]{ display:block; }
+
+    @media (prefers-reduced-motion:reduce){
+      [data-ocr] [data-ocr-src], [data-ocr] [data-ocr-campo]{ transition:none; }
+    }
+    /* Sin esto, 1fr no baja del min-content del <pre>, que con white-space:pre
+       es su renglon mas largo: la columna se iba a 654px dentro de un panel de
+       526 y, como el panel recorta, el final del texto quedaba inalcanzable.
+       Con min-width:0 la columna cede y manda el overflow-x del contenedor. */
+    [data-ocr-cols] > *{ min-width:0; }
+
+    @media (max-width:860px){
+      [data-ocr-cols]{ grid-template-columns:1fr !important; }
+    }
+  </style>
+
+  <section id="ocr" style="max-width:1160px; margin:0 auto; padding:20px 40px 110px;">
+    <div style="font-family:'Space Mono',monospace; font-size:13px; letter-spacing:0.12em; color:oklch(0.78 0.15 195); margin-bottom:14px;">DENTRO DEL OCR</div>
+    <h2 style="font-family:'Syne',sans-serif; font-weight:700; font-size:38px; margin:0 0 18px;">Cómo lee un certificado</h2>
+    <p style="font-size:16px; line-height:1.65; color:oklch(0.72 0.02 240); margin:0 0 40px; max-width:660px;">Esto es la salida real de tesseract sobre el certificado del paso 1, con su basura incluida. Elige un campo de la derecha y se enciende el trozo del que sale.</p>
+
+    <!-- las tres cifras, que hasta ahora solo estaban en prosa -->
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:18px; margin-bottom:40px;">
+      <div style="border:1px solid oklch(0.28 0.02 240); border-radius:12px; padding:20px 22px;">
+        <div data-tj-num style="font-family:'Syne',sans-serif; font-weight:700; font-size:34px; color:oklch(0.78 0.15 150); line-height:1;">+90%</div>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.62 0.02 240); margin-top:10px; line-height:1.5;">menos tiempo que digitando a mano</div>
+      </div>
+      <div style="border:1px solid oklch(0.28 0.02 240); border-radius:12px; padding:20px 22px;">
+        <div data-tj-num style="font-family:'Syne',sans-serif; font-weight:700; font-size:34px; color:oklch(0.78 0.15 150); line-height:1;">500+</div>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.62 0.02 240); margin-top:10px; line-height:1.5;">documentos al día de capacidad</div>
+      </div>
+      <div style="border:1px solid oklch(0.28 0.02 240); border-radius:12px; padding:20px 22px;">
+        <div data-tj-num style="font-family:'Syne',sans-serif; font-weight:700; font-size:34px; color:oklch(0.78 0.15 150); line-height:1;">98.5%</div>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.62 0.02 240); margin-top:10px; line-height:1.5;">de precisión en la extracción</div>
+      </div>
+    </div>
+
+    <div data-ocr data-activo="autor" style="border:1px solid oklch(0.28 0.02 240); border-radius:16px; overflow:hidden; background:oklch(0.14 0.02 245);">
+      <div data-ocr-cols style="display:grid; grid-template-columns:1.25fr 1fr;">
+
+        <!-- izquierda: lo que devuelve tesseract, tal cual -->
+        <div style="border-right:1px solid oklch(0.28 0.02 240);">
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; padding:14px 20px; border-bottom:1px solid oklch(0.28 0.02 240); font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240);">
+            <span>tesseract · salida cruda</span>
+            <span style="color:oklch(0.78 0.15 150);">1411 caracteres</span>
+          </div>
+          <div style="overflow-x:auto; padding:18px 20px;">
+<!-- Ojo: <x-dc> descarta los nodos de texto que son solo blancos. Un salto de
+     linea suelto entre dos </span><span> desaparece y junta los renglones:
+     ahi va un <br>, nunca un salto a secas. -->
+<pre style="margin:0; font-family:'Space Mono',monospace; font-size:11.5px; line-height:1.85; color:oklch(0.68 0.02 240); white-space:pre;">IV INTERNATIONAL CONGRESS ON SUSTAINABLE POWER NETWORKS
+ICSPN 2025 ~ Cartagena, Bolivar, Colombia
+<span data-ocr-src="ruido">a ea Pa re ee Ga</span>
+CERTIFICATE OF PARTICIPATION
+We hereby certify that <span data-ocr-src="autor">Elena Marcela Rueda Villamil</span> Participated as
+Speaker and Presenter of the paper named <span data-ocr-src="titulo">Adaptive Load
+Forecasting for Rural Microgrids Using Temporal Convolutional
+Networks</span> at the <span data-ocr-src="evento">Scientific Congress of the IV International
+Congress on Sustainable Power Networks - ICSPN 2025</span> that took
+place <span data-ocr-src="fecha">in Cartagena, Bolivar, Colombia from November 12th
+to 14th, 2025</span>.
+The Congress gathered delegates from 24 countries. All
+contributions were selected by the international Scientific
+Committee after a double-blind peer review process.
+Proceedings <span data-ocr-src="issn">ISSN: 2745-0198</span><br><span data-ocr-src="ruido">a a a De pen eal rete eee Tet eee Av allen sea ak ko earl I</span>
+SUBMISSION FORM
+Main Author's Name: <span data-ocr-src="autor">Elena Marcela Rueda Villamil</span>
+Institution: Universidad Industrial de Santander - Grupo de
+Investigacion en Sistemas de Energia
+Co-authors' Names: <span data-ocr-src="coautores">Hernan David Ocampo Zuluaga; Laura
+Cristina Pineda Serrano</span>
+Paper's Title: <span data-ocr-src="titulo">Adaptive Load Forecasting for Rural
+Microgrids Using Temporal Convolutional Networks</span>
+Type: Full paper - Oral presentation</pre>
+          </div>
+        </div>
+
+        <!-- derecha: lo que sacan los extractores -->
+        <div>
+          <div style="padding:14px 20px; border-bottom:1px solid oklch(0.28 0.02 240); font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240);">campos extraídos · elige uno</div>
+          <div style="display:flex; flex-direction:column; gap:10px; padding:18px 20px;">
+
+            <button type="button" data-ocr-campo="autor">
+              <div style="font-family:'Space Mono',monospace; font-size:11px; letter-spacing:0.1em; color:oklch(0.78 0.15 150); margin-bottom:5px;">AUTOR</div>
+              <div style="font-size:14px; color:oklch(0.9 0.01 240); line-height:1.45;">Elena Marcela Rueda Villamil</div>
+            </button>
+
+            <button type="button" data-ocr-campo="coautores">
+              <div style="font-family:'Space Mono',monospace; font-size:11px; letter-spacing:0.1em; color:oklch(0.78 0.15 150); margin-bottom:5px;">COAUTORES</div>
+              <div style="font-size:14px; color:oklch(0.9 0.01 240); line-height:1.45;">Hernan David Ocampo Zuluaga; Laura Cristina Pineda Serrano</div>
+            </button>
+
+            <button type="button" data-ocr-campo="titulo">
+              <div style="font-family:'Space Mono',monospace; font-size:11px; letter-spacing:0.1em; color:oklch(0.78 0.15 150); margin-bottom:5px;">TÍTULO</div>
+              <div style="font-size:14px; color:oklch(0.9 0.01 240); line-height:1.45;">Adaptive Load Forecasting for Rural Microgrids Using Temporal Convolutional Networks</div>
+            </button>
+
+            <button type="button" data-ocr-campo="evento">
+              <div style="font-family:'Space Mono',monospace; font-size:11px; letter-spacing:0.1em; color:oklch(0.78 0.15 150); margin-bottom:5px;">EVENTO</div>
+              <div style="font-size:14px; color:oklch(0.9 0.01 240); line-height:1.45;">Scientific Congress of the IV International Congress on Sustainable Power Networks</div>
+            </button>
+
+            <button type="button" data-ocr-campo="issn">
+              <div style="font-family:'Space Mono',monospace; font-size:11px; letter-spacing:0.1em; color:oklch(0.78 0.15 150); margin-bottom:5px;">ISSN</div>
+              <div style="font-size:14px; color:oklch(0.9 0.01 240); line-height:1.45;">2745-0198</div>
+            </button>
+
+            <button type="button" data-ocr-campo="fecha">
+              <div style="font-family:'Space Mono',monospace; font-size:11px; letter-spacing:0.1em; color:oklch(0.78 0.15 150); margin-bottom:5px;">FECHA / LUGAR</div>
+              <div style="font-size:14px; color:oklch(0.9 0.01 240); line-height:1.45;">12–14 nov 2025 · Cartagena, Bolívar, Colombia</div>
+            </button>
+
+            <button type="button" data-ocr-campo="ruido">
+              <div style="font-family:'Space Mono',monospace; font-size:11px; letter-spacing:0.1em; color:oklch(0.75 0.14 70); margin-bottom:5px;">RUIDO DESCARTADO</div>
+              <div style="font-size:14px; color:oklch(0.72 0.02 240); line-height:1.45;">2 renglones que no son texto</div>
+            </button>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- la regla que pesco el campo activo -->
+      <div style="border-top:1px solid oklch(0.28 0.02 240); padding:18px 22px; background:oklch(0.16 0.02 245);">
+        <div style="font-family:'Space Mono',monospace; font-size:11px; letter-spacing:0.1em; color:oklch(0.6 0.02 240); margin-bottom:8px;">LA REGLA QUE LO PESCA</div>
+        <div style="font-size:15px; line-height:1.6; color:oklch(0.82 0.01 240);">
+          <div data-ocr-regla="autor">Aparece dos veces: en la frase de certificación y tras la etiqueta <span style="font-family:'Space Mono',monospace; color:oklch(0.78 0.15 195);">Main Author's Name:</span> del formulario. El extractor se queda con la del formulario y usa la otra para comprobar que coinciden; si no coinciden, el documento se marca para revisión.</div>
+          <div data-ocr-regla="coautores">Todo lo que sigue a <span style="font-family:'Space Mono',monospace; color:oklch(0.78 0.15 195);">Co-authors' Names:</span>, partido por punto y coma. De ahí salen dos nombres que, con el autor, dan los <span style="color:oklch(0.88 0.01 240);">3 autores</span> entre los que se reparte el puntaje.</div>
+          <div data-ocr-regla="titulo">También aparece dos veces. La del formulario gana porque viene sin cortes; la de la frase de certificación queda de respaldo por si el OCR parte la línea.</div>
+          <div data-ocr-regla="evento">Se toma el nombre largo del congreso, no el acrónimo <span style="font-family:'Space Mono',monospace; color:oklch(0.78 0.15 195);">ICSPN 2025</span> del encabezado: el formato oficial pide el nombre completo.</div>
+          <div data-ocr-regla="issn">Un patrón de cuatro dígitos, guion y tres dígitos más un dígito o X, buscado cerca de la palabra ISSN. Es el campo más fácil y el que más vale: sin ISSN el criterio de visibilidad no suma.</div>
+          <div data-ocr-regla="fecha">Un solo renglón da ciudad, departamento, país y el rango de fechas. Se normaliza a <span style="font-family:'Space Mono',monospace; color:oklch(0.78 0.15 195);">2025-11-12</span> para que la plantilla lo lea como fecha y no como texto.</div>
+          <div data-ocr-regla="ruido">Eran una línea horizontal y un sello del certificado. Tesseract intenta leerlos igual y devuelve letras sueltas. Se descartan los renglones sin palabras reconocibles, antes de que los extractores toquen nada.</div>
+        </div>
+      </div>
+    </div>
+
+    <p style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.55 0.02 240); margin:18px 0 0; line-height:1.6;">Ejemplo reproducible con datos ficticios. El OCR, las reglas y el Excel son los del proyecto.</p>
+  </section>
+
+  <script>
+  (function(){
+    // El campo activo vive en data-activo del panel, y de ahi salen el boton
+    // marcado y el texto de la regla. El resaltado del texto crudo, en cambio,
+    // se pinta a mano: ver el comentario del CSS.
+    function pintar(panel){
+      var k = panel.getAttribute('data-activo');
+      var tramos = panel.querySelectorAll('[data-ocr-src]');
+      for(var i = 0; i < tramos.length; i++){
+        tramos[i].classList.toggle('ocr-on', tramos[i].getAttribute('data-ocr-src') === k);
+      }
+    }
+    function pintarTodos(){
+      var ps = document.querySelectorAll('[data-ocr]');
+      for(var i = 0; i < ps.length; i++) pintar(ps[i]);
+    }
+
+    // Delegado en document y sin guardar nodos: <x-dc> vuelve a renderizar la
+    // pagina poco despues de cargar y cualquier referencia quedaria colgando.
+    document.addEventListener('click', function(e){
+      var b = e.target && e.target.closest ? e.target.closest('[data-ocr-campo]') : null;
+      if(!b) return;
+      var panel = b.closest('[data-ocr]');
+      if(!panel) return;
+      panel.setAttribute('data-activo', b.getAttribute('data-ocr-campo'));
+      pintar(panel);
+    });
+
+    pintarTodos();
+    // El re-render de <x-dc> se lleva por delante la clase, asi que se repinta
+    // mientras el DOM siga cambiando. Observa childList, no atributos, y el
+    // toggle no toca nada cuando ya esta como debe: no se realimenta.
+    var mo = new MutationObserver(pintarTodos);
+    mo.observe(document.documentElement, { childList:true, subtree:true });
+    setTimeout(function(){ mo.disconnect(); }, 12000);
+  })();
+  </script>
+  <!-- ===== fin dentro del OCR ===== -->
+
+  <!-- PROCESO -->
+  <section id="proceso" style="background:oklch(0.18 0.02 240); border-top:1px solid oklch(0.28 0.02 240); border-bottom:1px solid oklch(0.28 0.02 240);">
+    <div style="max-width:1160px; margin:0 auto; padding:110px 40px;">
+      <div style="font-family:'Space Mono',monospace; font-size:13px; letter-spacing:0.12em; color:oklch(0.78 0.15 195); margin-bottom:14px;">CÓMO TRABAJO</div>
+      <h2 style="font-family:'Syne',sans-serif; font-weight:700; font-size:38px; margin:0 0 56px;">De la idea a la entrega</h2>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:40px;">
+        <div>
+          <div style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.78 0.15 150); margin-bottom:12px;">01</div>
+          <h3 style="font-family:'Syne',sans-serif; font-weight:700; font-size:19px; margin:0 0 10px;">Conversamos</h3>
+          <p style="font-size:15px; line-height:1.6; color:oklch(0.68 0.02 240); margin:0;">Entiendo tu operación y el problema real antes de proponer cualquier tecnología.</p>
+        </div>
+        <div>
+          <div style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.78 0.15 150); margin-bottom:12px;">02</div>
+          <h3 style="font-family:'Syne',sans-serif; font-weight:700; font-size:19px; margin:0 0 10px;">Propuesta a medida</h3>
+          <p style="font-size:15px; line-height:1.6; color:oklch(0.68 0.02 240); margin:0;">Alcance, tecnología y tiempo de entrega por escrito. Cada proyecto se cotiza según lo que necesitas, sin paquetes cerrados.</p>
+        </div>
+        <div>
+          <div style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.78 0.15 150); margin-bottom:12px;">03</div>
+          <h3 style="font-family:'Syne',sans-serif; font-weight:700; font-size:19px; margin:0 0 10px;">Desarrollo por entregas</h3>
+          <p style="font-size:15px; line-height:1.6; color:oklch(0.68 0.02 240); margin:0;">Ves avances funcionales durante el proceso, no solo al final. Ajustamos sobre la marcha.</p>
+        </div>
+        <div>
+          <div style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.78 0.15 150); margin-bottom:12px;">04</div>
+          <h3 style="font-family:'Syne',sans-serif; font-weight:700; font-size:19px; margin:0 0 10px;">Entrega y acompañamiento</h3>
+          <p style="font-size:15px; line-height:1.6; color:oklch(0.68 0.02 240); margin:0;">Instalación, capacitación al equipo y soporte después de poner el sistema en marcha.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section style="max-width:1160px; margin:0 auto; padding:110px 40px;">
+    <div style="font-family:'Space Mono',monospace; font-size:13px; letter-spacing:0.12em; color:oklch(0.78 0.15 195); margin-bottom:14px;">CLIENTES</div>
+    <h2 style="font-family:'Syne',sans-serif; font-weight:700; font-size:38px; margin:0 0 56px;">Lo que dicen del trabajo</h2>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:24px;">
+      <div style="border:1px solid oklch(0.28 0.02 240); border-radius:14px; padding:32px;">
+        <p style="font-family:'Syne',sans-serif; font-weight:600; font-size:18px; line-height:1.55; color:oklch(0.88 0.01 240); margin:0 0 24px;">Antes, cada vez que se caía el internet dejábamos de facturar y la gente se iba a otra droguería. Con FarmaLite seguimos vendiendo igual y al cerrar el día las cuentas cuadran solas.</p>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240);">CLAUDIA OSORIO · DUEÑA · DROGUERÍAPLUS</div>
+      </div>
+      <div style="border:1px solid oklch(0.28 0.02 240); border-radius:14px; padding:32px;">
+        <p style="font-family:'Syne',sans-serif; font-weight:600; font-size:18px; line-height:1.55; color:oklch(0.88 0.01 240); margin:0 0 24px;">Teníamos personal digitando documentos escaneados durante horas y siempre aparecían errores. Ahora los reportes se generan el mismo día y ese tiempo lo dedicamos a lo académico.</p>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240);">LUZ MARINA · DIRECTORA DIEF · UIS</div>
+      </div>
+      <div style="border:1px solid oklch(0.28 0.02 240); border-radius:14px; padding:32px;">
+        <p style="font-family:'Syne',sans-serif; font-weight:600; font-size:18px; line-height:1.55; color:oklch(0.88 0.01 240); margin:0 0 24px;">Manejábamos las órdenes en cuadernos y siempre se perdía algo. Hoy sé en qué va cada carro y qué repuestos tengo sin levantarme del escritorio.</p>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240);">JOAN PARADA · DUEÑO · TALLER JP RACING</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STACK -->
+  <section id="stack" style="background:oklch(0.18 0.02 240); border-top:1px solid oklch(0.28 0.02 240); border-bottom:1px solid oklch(0.28 0.02 240);">
+    <div style="max-width:1160px; margin:0 auto; padding:110px 40px;">
+      <div style="font-family:'Space Mono',monospace; font-size:13px; letter-spacing:0.12em; color:oklch(0.78 0.15 195); margin-bottom:14px;">STACK TECNOLÓGICO</div>
+      <h2 style="font-family:'Syne',sans-serif; font-weight:700; font-size:38px; margin:0 0 56px;">Herramientas que uso</h2>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:36px 48px;">
+        <div><div style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.78 0.15 150); margin-bottom:8px;">LENGUAJES</div><div style="font-size:15px; color:oklch(0.85 0.01 240);">Python · JavaScript · PHP · Dart · SQL · HTML5 · CSS3</div></div>
+        <div><div style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.78 0.15 150); margin-bottom:8px;">FRONTEND Y MÓVIL</div><div style="font-size:15px; color:oklch(0.85 0.01 240);">React · Next.js · Flutter · Tailwind CSS · Leaflet · Chart.js · GSAP</div></div>
+        <div><div style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.78 0.15 150); margin-bottom:8px;">BACKEND Y WEB</div><div style="font-size:15px; color:oklch(0.85 0.01 240);">Node.js · APIs REST · PWA · Service Workers</div></div>
+        <div><div style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.78 0.15 150); margin-bottom:8px;">BASES DE DATOS</div><div style="font-size:15px; color:oklch(0.85 0.01 240);">PostgreSQL (pgvector) · Supabase · SQLite · Firebase</div></div>
+        <div><div style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.78 0.15 150); margin-bottom:8px;">IA Y RAG</div><div style="font-size:15px; color:oklch(0.85 0.01 240);">RAG / búsqueda híbrida · Citas verificadas · OCR</div></div>
+        <div><div style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.78 0.15 150); margin-bottom:8px;">AUTOMATIZACIÓN</div><div style="font-size:15px; color:oklch(0.85 0.01 240);">Selenium · RPA · Scripting</div></div>
+        <div><div style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.78 0.15 150); margin-bottom:8px;">DEVOPS Y CLOUD</div><div style="font-size:15px; color:oklch(0.85 0.01 240);">Docker · Git · GitHub · CI/CD · Vercel</div></div>
+        <div><div style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.78 0.15 150); margin-bottom:8px;">E-COMMERCE</div><div style="font-size:15px; color:oklch(0.85 0.01 240);">Shopify (Liquid) · Meta Pixel · WooCommerce</div></div>
+      </div>
+
+      <div style="margin-top:56px; border-top:1px solid oklch(0.28 0.02 240); padding-top:40px;">
+        <div style="font-family:'Space Mono',monospace; font-size:13px; letter-spacing:0.12em; color:oklch(0.78 0.15 195); margin-bottom:14px;">FORMACIÓN Y CERTIFICACIONES</div>
+        <h3 style="font-family:'Syne',sans-serif; font-weight:700; font-size:22px; margin:0 0 10px;">Ingeniería de Sistemas · Universidad Industrial de Santander (UIS)</h3>
+        <div style="font-family:'Space Mono',monospace; font-size:13px; color:oklch(0.78 0.15 150); margin-bottom:10px;">2020 – Dic. 2026 · Estudios finalizados · Grado: 17 de diciembre de 2026</div>
+        <div style="font-size:15px; line-height:1.6; color:oklch(0.85 0.01 240); margin-bottom:24px;">Trabajo de grado sustentado (4.6/5.0): Arquitecturas de Software Auto-Evolutivas Basadas en Modelos de Lenguaje y Retroalimentación en Producción</div>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; letter-spacing:0.08em; color:oklch(0.78 0.15 150); margin-bottom:10px;">CISCO NETWORKING ACADEMY</div>
+        <ul style="margin:0 0 20px; padding-left:18px; font-size:15px; line-height:1.7; color:oklch(0.85 0.01 240);">
+          <li>Introducción a la Ciberseguridad (mayo 2025)</li>
+          <li>Networking Basics (noviembre 2024)</li>
+        </ul>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.68 0.02 240);">Idiomas: Español (nativo) · Inglés intermedio (B1–B2)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CIERRE -->
+  <section style="max-width:1160px; margin:0 auto; padding:130px 40px 100px;">
+    <h2 style="font-family:'Syne',sans-serif; font-weight:800; font-size:44px; margin:0 0 16px;">Trabajemos juntos</h2>
+    <p style="font-size:18px; color:oklch(0.68 0.02 240); margin:0 0 8px;">Construyamos la próxima solución tecnológica.</p>
+    <p style="font-family:'Syne',sans-serif; font-weight:600; font-size:20px; color:oklch(0.78 0.15 195); margin:0 0 36px;">Cuéntame el problema y te propongo cómo resolverlo.</p>
+    <div style="display:flex; flex-wrap:wrap; gap:14px; margin-bottom:16px;">
+      <a data-tj-mag href="https://wa.me/573046279171" target="_blank" rel="noopener noreferrer" style="font-size:15px; font-weight:600; padding:14px 26px; border-radius:10px; background:oklch(0.78 0.15 195); color:oklch(0.18 0.03 240); text-decoration:none;" style-hover="background:oklch(0.85 0.16 195); text-decoration:none">Escríbeme por WhatsApp</a>
+      <a data-tj-mag href="mailto:ing.luisjimeneztj@gmail.com" style="font-size:15px; font-weight:600; padding:14px 26px; border-radius:10px; border:1px solid oklch(0.35 0.02 240); color:oklch(0.9 0.01 240); text-decoration:none;" style-hover="border-color:oklch(0.6 0.05 195); text-decoration:none">Enviar correo</a>
+    </div>
+    <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240); margin-bottom:56px;">Cuéntame qué necesitas y te envío una propuesta con alcance, tiempo y cotización personalizada.</div>
+    <div style="display:flex; flex-wrap:wrap; gap:40px 64px; border-top:1px solid oklch(0.28 0.02 240); padding-top:40px;">
+      <div>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240); margin-bottom:6px;">GITHUB</div>
+        <a href="https://github.com/Santiago17tj" target="_blank" rel="noopener noreferrer" style="font-size:16px;">github.com/Santiago17tj</a>
+      </div>
+      <div>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240); margin-bottom:6px;">LINKEDIN</div>
+        <a href="https://www.linkedin.com/in/luis-santiago-tarazona-jim%C3%A9nez-60b4232a1/" target="_blank" rel="noopener noreferrer" style="font-size:16px;">Luis Santiago Tarazona Jiménez</a>
+      </div>
+      <div>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240); margin-bottom:6px;">CORREO</div>
+        <a href="mailto:ing.luisjimeneztj@gmail.com" style="font-size:16px;">ing.luisjimeneztj@gmail.com</a>
+      </div>
+      <div>
+        <div style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.6 0.02 240); margin-bottom:6px;">WHATSAPP</div>
+        <a href="https://wa.me/573046279171" target="_blank" rel="noopener noreferrer" style="font-size:16px;">+57 304 627 9171</a>
+      </div>
+    </div>
+  </section>
+
+  <footer style="max-width:1160px; margin:0 auto; padding:0 40px 48px;">
+    <p style="font-family:'Space Mono',monospace; font-size:12px; color:oklch(0.45 0.02 240); margin:0;">© 2026 Luis Santiago Tarazona Jiménez</p>
+  </footer>
+
+</div>
+
+</x-dc>
+
+
+
+<!-- ===== Intro de marca + cursor (TJ) ===== -->
+<style>
+/* El overlay se va solo con CSS aunque el JS falle: asi la pagina nunca
+   queda atrapada detras de una intro rota. */
+#tj-intro{
+  position:fixed; inset:0; z-index:2147483000;
+  background:#05070a;
+  display:grid; place-items:center;
+  animation:tjOut .85s cubic-bezier(.65,0,.2,1) 2.45s forwards;
+  will-change:clip-path,opacity;
+}
+@keyframes tjOut{
+  to{ clip-path:circle(150% at 50% 45%); opacity:0; visibility:hidden; pointer-events:none; }
+}
+#tj-intro::after{ /* vineta para dar profundidad al fondo */
+  content:''; position:absolute; inset:0; pointer-events:none;
+  background:radial-gradient(60% 55% at 50% 45%, rgba(37,99,235,.13), transparent 70%);
+}
+
+.tj-stage{ perspective:1400px; perspective-origin:50% 45%; display:grid; place-items:center; }
+.tj-obj{
+  position:relative; width:min(34vmin,230px); aspect-ratio:1;
+  transform-style:preserve-3d;
+  animation:tjSpin 1.75s cubic-bezier(.16,.84,.28,1) .25s both;
+}
+.tj-obj img{
+  position:absolute; inset:0; width:100%; height:100%;
+  object-fit:contain; transform-style:preserve-3d;
+}
+@keyframes tjSpin{
+  0%   { transform:rotateX(24deg) rotateY(-88deg) translateZ(-160px) scale(.62); }
+  60%  { transform:rotateX(6deg)  rotateY(14deg)  translateZ(10px)   scale(1.06); }
+  80%  { transform:rotateX(-2deg) rotateY(-6deg)  translateZ(0)      scale(.99); }
+  100% { transform:rotateX(0deg)  rotateY(0deg)   translateZ(0)      scale(1); }
+}
+/* al aterrizar, la extrusion se comprime y el objeto 3D se vuelve la marca plana */
+.tj-obj.tj-flat img{ transition:transform .5s cubic-bezier(.6,0,.2,1), filter .5s ease; }
+
+/* barrido especular que cruza el logo */
+.tj-gloss{
+  position:absolute; inset:-12%; pointer-events:none; overflow:hidden; border-radius:12px;
+  transform:translateZ(2px);
+}
+.tj-gloss::before{
+  content:''; position:absolute; top:-30%; bottom:-30%; width:36%; left:-45%;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);
+  filter:blur(6px);
+  animation:tjGloss 1.05s cubic-bezier(.4,0,.3,1) 1.15s both;
+}
+@keyframes tjGloss{ to{ left:118%; } }
+
+/* onda de choque al asentarse */
+.tj-ring{
+  position:absolute; left:50%; top:50%; width:34vmin; max-width:230px; aspect-ratio:1;
+  translate:-50% -50%; border-radius:50%;
+  border:1.5px solid rgba(56,189,248,.75);
+  opacity:0; animation:tjShock .85s cubic-bezier(.2,.7,.3,1) 1.55s both;
+}
+@keyframes tjShock{
+  0%{ transform:scale(.55); opacity:0; }
+  18%{ opacity:.85; }
+  100%{ transform:scale(2.5); opacity:0; }
+}
+
+/* linea de escaneo inicial */
+.tj-scan{
+  position:absolute; left:0; right:0; height:1px;
+  background:linear-gradient(90deg,transparent,rgba(56,189,248,.85),transparent);
+  animation:tjScan 1s cubic-bezier(.5,0,.5,1) both;
+}
+@keyframes tjScan{ 0%{ top:0; opacity:0 } 12%{opacity:1} 88%{opacity:1} 100%{ top:100%; opacity:0 } }
+
+.tj-word{ position:absolute; left:0; right:0; top:calc(50% + min(20vmin,150px)); text-align:center; padding-inline:16px; }
+.tj-name{
+  font-family:'Syne',sans-serif; font-weight:700;
+  font-size:clamp(15px,2.4vw,22px); letter-spacing:.16em;
+  color:oklch(0.96 0.01 240); margin:0;
+  animation:tjUp .7s cubic-bezier(.2,.7,.3,1) 1.5s both;
+}
+.tj-rule{
+  width:0; height:1px; margin:14px auto 12px;
+  background:linear-gradient(90deg,transparent,oklch(0.78 0.15 150),transparent);
+  animation:tjRule .6s cubic-bezier(.4,0,.2,1) 1.75s both;
+}
+@keyframes tjRule{ to{ width:min(210px,42vw) } }
+.tj-role{
+  font-family:'Space Mono',monospace; font-size:11px; letter-spacing:.28em;
+  color:oklch(0.78 0.15 150); margin:0;
+  animation:tjUp .7s cubic-bezier(.2,.7,.3,1) 1.95s both;
+}
+@keyframes tjUp{ from{ opacity:0; transform:translateY(10px) } to{ opacity:1; transform:none } }
+
+
+@media (prefers-reduced-motion:reduce){
+  #tj-intro{ animation:tjFadeQuick .3s ease .2s forwards }
+  @keyframes tjFadeQuick{ to{ opacity:0; visibility:hidden; pointer-events:none } }
+  .tj-obj,.tj-gloss::before,.tj-ring,.tj-scan,.tj-name,.tj-rule,.tj-role{ animation:none !important }
+  .tj-obj{ transform:none }
+}
+</style>
+
+<div id="tj-intro" aria-hidden="true">
+  <div class="tj-scan"></div>
+  <div class="tj-stage">
+    <div class="tj-obj" id="tj-obj">
+      <div class="tj-gloss"></div>
+    </div>
+  </div>
+  <div class="tj-ring"></div>
+  <div class="tj-word">
+    <p class="tj-name">LUIS SANTIAGO TARAZONA JIMÉNEZ</p>
+    <div class="tj-rule"></div>
+    <p class="tj-role">DESARROLLADOR DE SOFTWARE</p>
+  </div>
+</div>
+
+
+
+<script>
+(function(){
+  var LOGO = "b7e4d9a1-3c62-4f08-9a55-2e1d8b04c7f3";
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var intro = document.getElementById('tj-intro');
+  var root = document.documentElement;
+
+  /* ---------- intro ---------- */
+  function closeIntro(){
+    if(!intro) return;
+    intro.style.display = 'none';
+    root.style.overflow = '';
+  }
+
+  // Ya vista en esta pestana: no repetirla en cada navegacion.
+  var seen = false;
+  try { seen = sessionStorage.getItem('tj-intro') === '1'; } catch(e){}
+
+  if(seen || reduce){
+    if(seen) closeIntro();
+  } else {
+    try { sessionStorage.setItem('tj-intro','1'); } catch(e){}
+    root.style.overflow = 'hidden';
+
+    var obj = document.getElementById('tj-obj');
+    if(obj){
+      // Extrusion real: copias del logo separadas en Z. Las traseras van
+      // oscurecidas y hacen de cuerpo solido al girar.
+      var LAYERS = 16, STEP = 1.7;
+      for(var i = LAYERS - 1; i >= 0; i--){
+        var im = document.createElement('img');
+        im.src = LOGO; im.alt = '';
+        var t = i / (LAYERS - 1);
+        im.style.transform = 'translateZ(' + (-i * STEP) + 'px)';
+        if(i === 0){
+          // i=0 es la cara frontal a todo color; se anade la ultima, asi que
+          // hay que marcarla en vez de fiarse del indice en el DOM.
+          im.className = 'tj-face';
+          im.style.filter = 'drop-shadow(0 0 26px rgba(37,99,235,.55))';
+        } else {
+          im.style.filter = 'brightness(' + (0.42 - t * 0.30).toFixed(3) + ') saturate(.75)';
+        }
+        obj.appendChild(im);
+      }
+      // al terminar el giro, la profundidad colapsa: el objeto 3D se vuelve la marca
+      setTimeout(function(){
+        obj.classList.add('tj-flat');
+        var walls = obj.querySelectorAll('img:not(.tj-face)');
+        for(var k = 0; k < walls.length; k++){
+          walls[k].style.transform = 'translateZ(0)';
+          walls[k].style.opacity = '0';
+        }
+      }, 1750);
+    }
+
+    // Cierre: el CSS ya lo oculta solo; esto libera el scroll y saca el nodo.
+    setTimeout(closeIntro, 3400);
+    // Salida de emergencia si algo se atasca.
+    addEventListener('keydown', function(e){ if(e.key === 'Escape') closeIntro(); });
+    intro.addEventListener('click', closeIntro);
+  }
+
+})();
+</script>
+<!-- ===== fin intro de marca ===== -->
+
+
+<!-- ===== Aparicion de proyectos al hacer scroll ===== -->
+<style>
+/* El estado oculto SOLO se aplica cuando el JS ha marcado el documento.
+   Si el JS falla o no hay IntersectionObserver, las tarjetas quedan
+   visibles de siempre en vez de desaparecer para todo el mundo. */
+html.tj-rev-ready [data-tj-rev]{ perspective:1200px; }
+html.tj-rev-ready [data-tj-rev] > div{
+  opacity:0;
+  transition:opacity .75s cubic-bezier(.2,.7,.3,1), transform .75s cubic-bezier(.2,.7,.3,1);
+  will-change:opacity, transform;
+}
+/* cada mitad entra desde su propio lado, asi la alternancia de las tarjetas
+   se traduce sola en direcciones opuestas */
+html.tj-rev-ready [data-tj-rev] > div:nth-child(1){ transform:translate3d(-26px,26px,0) rotateY(5deg); }
+html.tj-rev-ready [data-tj-rev] > div:nth-child(2){ transform:translate3d(26px,26px,0) rotateY(-5deg); transition-delay:.13s; }
+html.tj-rev-ready [data-tj-rev].tj-in > div{ opacity:1; transform:none; }
+
+@media (prefers-reduced-motion:reduce){
+  html.tj-rev-ready [data-tj-rev] > div{ opacity:1 !important; transform:none !important; transition:none !important; }
+}
+</style>
+<script>
+(function(){
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Sin soporte de IntersectionObserver no se oculta nada: mejor sin animacion
+  // que con las tarjetas invisibles.
+  if(reduce || !('IntersectionObserver' in window)) return;
+
+  // El contenido de <x-dc> se vuelve a renderizar poco despues de cargar, asi
+  // que los nodos de los proyectos se sustituyen por otros nuevos. Guardar
+  // referencias aqui deja el observador vigilando elementos ya desconectados,
+  // asi que siempre se vuelve a consultar el documento.
+  var vistos = new WeakSet();
+
+  var io = new IntersectionObserver(function(entradas){
+    for(var i = 0; i < entradas.length; i++){
+      if(entradas[i].isIntersecting){
+        entradas[i].target.classList.add('tj-in');
+        io.unobserve(entradas[i].target);
+      }
+    }
+  }, { threshold: 0.18, rootMargin: '0px 0px -8% 0px' });
+
+  function revisar(){
+    var tarjetas = document.querySelectorAll('[data-tj-rev]');
+    if(!tarjetas.length) return;
+    document.documentElement.classList.add('tj-rev-ready');
+    for(var i = 0; i < tarjetas.length; i++){
+      if(vistos.has(tarjetas[i])) continue;
+      vistos.add(tarjetas[i]);
+      io.observe(tarjetas[i]);
+    }
+  }
+
+  revisar();
+
+  // Se vuelve a revisar en cuanto el DOM cambie, para enganchar las tarjetas
+  // nuevas en el mismo momento en que sustituyen a las viejas.
+  var mo = new MutationObserver(revisar);
+  mo.observe(document.documentElement, { childList:true, subtree:true });
+  setTimeout(function(){ mo.disconnect(); }, 12000);
+
+  // Red de seguridad: pase lo que pase, a los 8 s se muestran todas.
+  // Se consulta el documento de nuevo, nunca una lista guardada antes.
+  setTimeout(function(){
+    var tarjetas = document.querySelectorAll('[data-tj-rev]');
+    for(var i = 0; i < tarjetas.length; i++) tarjetas[i].classList.add('tj-in');
+  }, 8000);
+})();
+</script>
+<!-- ===== fin aparicion de proyectos ===== -->
+
+
+<!-- ===== Metricas que cuentan + inclinacion 3D de las capturas ===== -->
+<style>
+/* La inclinacion solo con raton de verdad. En tactil no se toca nada. */
+@media (hover:hover) and (pointer:fine){
+  [data-tj-tilt]{
+    position:relative;
+    transition:transform .5s cubic-bezier(.2,.7,.3,1);
+    will-change:transform;
+  }
+  /* brillo que sigue al cursor; queda recortado por el overflow:hidden
+     que ya tenia el contenedor */
+  [data-tj-tilt]::after{
+    content:''; position:absolute; inset:0; pointer-events:none;
+    opacity:0; transition:opacity .35s ease;
+    background:radial-gradient(340px circle at var(--tj-mx,50%) var(--tj-my,50%),
+      rgba(125,211,252,.16), rgba(56,189,248,.05) 40%, transparent 65%);
+  }
+  [data-tj-tilt].tj-tilting::after{ opacity:1 }
+}
+
+@media (prefers-reduced-motion:reduce){
+  [data-tj-tilt]{ transition:none !important; transform:none !important }
+  [data-tj-tilt]::after{ display:none }
+}
+</style>
+<script>
+(function(){
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------------- metricas que cuentan ---------------- */
+  /* Si esto falla, el numero real ya esta escrito en el HTML y se queda tal
+     cual: la animacion solo puede quitar valor visualmente, nunca ocultarlo. */
+  if(!reduce && 'IntersectionObserver' in window){
+    var contados = new WeakSet();
+
+    function animar(el){
+      var txt = (el.textContent || '').trim();
+      // separa prefijo (<, +), numero y sufijo (%, min, s, dias...)
+      var m = txt.match(/^([^\d-]*)(\d+(?:[.,]\d+)?)(.*)$/);
+      if(!m) return;
+      var pre = m[1], crudo = m[2].replace(',', '.'), suf = m[3];
+      var fin = parseFloat(crudo);
+      if(!isFinite(fin)) return;
+      var dec = (crudo.split('.')[1] || '').length;
+      if(fin === 0){ return; }
+
+      var DUR = 1100, t0 = null;
+      function paso(ts){
+        if(t0 === null) t0 = ts;
+        var p = Math.min((ts - t0) / DUR, 1);
+        var e = 1 - Math.pow(1 - p, 3); // easeOutCubic
+        el.textContent = pre + (fin * e).toFixed(dec) + suf;
+        if(p < 1) requestAnimationFrame(paso);
+        else el.textContent = txt; // se restaura el original exacto
+      }
+      requestAnimationFrame(paso);
+    }
+
+    var ioNum = new IntersectionObserver(function(es){
+      for(var i = 0; i < es.length; i++){
+        if(!es[i].isIntersecting) continue;
+        ioNum.unobserve(es[i].target);
+        animar(es[i].target);
+      }
+    }, { threshold: 0.6 });
+
+    // El contenido de <x-dc> se re-renderiza tras cargar y sustituye los
+    // nodos, asi que nunca se guardan referencias: se vuelve a consultar.
+    function revisarNums(){
+      var ns = document.querySelectorAll('[data-tj-num]');
+      for(var i = 0; i < ns.length; i++){
+        if(contados.has(ns[i])) continue;
+        contados.add(ns[i]);
+        ioNum.observe(ns[i]);
+      }
+    }
+    revisarNums();
+    var moNum = new MutationObserver(revisarNums);
+    moNum.observe(document.documentElement, { childList:true, subtree:true });
+    setTimeout(function(){ moNum.disconnect(); }, 12000);
+  }
+
+  /* ---------------- inclinacion 3D de las capturas ---------------- */
+  var fino = matchMedia('(hover:hover) and (pointer:fine)').matches;
+  if(fino && !reduce){
+    var MAX = 6;      // grados
+    var actual = null;
+
+    // Delegacion en document: no se guarda ninguna referencia a las tarjetas,
+    // asi que da igual que <x-dc> las sustituya despues de cargar.
+    addEventListener('pointermove', function(e){
+      var el = e.target && e.target.closest ? e.target.closest('[data-tj-tilt]') : null;
+
+      if(el !== actual && actual){ soltar(actual); actual = null; }
+      if(!el) return;
+      // no inclinar una tarjeta que todavia no ha aparecido
+      var tarjeta = el.closest('[data-tj-rev]');
+      if(tarjeta && !tarjeta.classList.contains('tj-in')) return;
+
+      if(el !== actual){
+        actual = el;
+        el.classList.add('tj-tilting');
+        el.style.transition = 'none';
+      }
+      var r = el.getBoundingClientRect();
+      var px = (e.clientX - r.left) / r.width;
+      var py = (e.clientY - r.top) / r.height;
+      el.style.setProperty('--tj-mx', (px * 100).toFixed(1) + '%');
+      el.style.setProperty('--tj-my', (py * 100).toFixed(1) + '%');
+      el.style.transform =
+        'perspective(900px) rotateX(' + (-(py - .5) * 2 * MAX).toFixed(2) + 'deg)' +
+        ' rotateY(' + ((px - .5) * 2 * MAX).toFixed(2) + 'deg) scale(1.015)';
+    }, { passive:true });
+
+    function soltar(el){
+      el.classList.remove('tj-tilting');
+      el.style.transition = '';   // vuelve a la transicion suave del CSS
+      el.style.transform = '';    // y al transform que le toque por hoja de estilos
+    }
+    function soltarTodo(){
+      if(actual){ soltar(actual); actual = null; }
+      // por si quedara alguna suelta: se consulta el documento, nunca una lista
+      var t = document.querySelectorAll('[data-tj-tilt].tj-tilting');
+      for(var i = 0; i < t.length; i++) soltar(t[i]);
+    }
+    // Varias salidas, porque si una falla la captura se queda torcida:
+    // el puntero sale del documento, la ventana pierde el foco, o el usuario
+    // hace scroll con la rueda sin mover el raton.
+    document.addEventListener('pointerleave', soltarTodo, { passive:true });
+    document.addEventListener('pointerout', function(e){ if(!e.relatedTarget) soltarTodo(); }, { passive:true });
+    addEventListener('blur', soltarTodo);
+    addEventListener('scroll', function(){ if(actual) soltarTodo(); }, { passive:true });
+  }
+})();
+</script>
+<!-- ===== fin metricas + inclinacion ===== -->
+
+
+<!-- ===== Enlaces a los proyectos en vivo ===== -->
+<style>
+/* La captura entera es zona de clic. Hace falta position:relative fuera de
+   cualquier media query: en tactil no aplica la regla de la inclinacion y el
+   overlay se posicionaria contra el ancestro equivocado. */
+[data-tj-visit]{ position:relative; }
+[data-tj-visit] .tj-hit{ position:absolute; inset:0; display:block; }
+
+.tj-ver{
+  display:inline-flex; align-items:center; gap:8px; margin-top:18px;
+  font-family:'Space Mono',monospace; font-size:11px; letter-spacing:0.14em;
+  color:oklch(0.82 0.14 195);
+  border:1px solid oklch(0.38 0.07 195); border-radius:999px;
+  padding:9px 16px; text-decoration:none;
+  transition:background .25s ease, border-color .25s ease, color .25s ease;
+}
+.tj-ver:hover{
+  background:oklch(0.30 0.06 195 / 0.35);
+  border-color:oklch(0.55 0.12 195);
+  color:oklch(0.92 0.10 195);
+}
+
+/* Etiqueta que sigue al puntero sobre una captura enlazable. */
+#tj-visit-cur{ display:none }
+@media (hover:hover) and (pointer:fine){
+  #tj-visit-cur{
+    display:block; position:fixed; left:0; top:0;
+    z-index:2147482001; pointer-events:none;
+    font-family:'Space Mono',monospace; font-size:10px; letter-spacing:0.18em;
+    color:#04121a; background:linear-gradient(135deg,#7dd3fc,#22d3ee);
+    padding:6px 11px; border-radius:999px; white-space:nowrap;
+    opacity:0; transition:opacity .18s ease;
+    box-shadow:0 4px 14px rgba(34,211,238,.28);
+  }
+  #tj-visit-cur.on{ opacity:1 }
+}
+@media (prefers-reduced-motion:reduce){
+  .tj-ver{ transition:none }
+  #tj-visit-cur{ transition:none }
+}
+</style>
+
+<div id="tj-visit-cur" aria-hidden="true">VER SITIO</div>
+
+<script>
+(function(){
+  var fino = matchMedia('(hover:hover) and (pointer:fine)').matches;
+  if(!fino) return;
+  var et = document.getElementById('tj-visit-cur');
+  if(!et) return;
+
+  // Delegado en document: el re-render de <x-dc> sustituye las tarjetas, asi
+  // que no se guarda ninguna referencia a ellas.
+  addEventListener('pointermove', function(e){
+    var sobre = e.target && e.target.closest ? e.target.closest('[data-tj-visit]') : null;
+    if(sobre){
+      et.style.transform = 'translate3d(' + (e.clientX + 20) + 'px,' + (e.clientY + 20) + 'px,0)';
+      et.classList.add('on');
+    } else if(et.classList.contains('on')){
+      et.classList.remove('on');
+    }
+  }, { passive:true });
+
+  addEventListener('blur', function(){ et.classList.remove('on'); });
+  document.addEventListener('pointerleave', function(){ et.classList.remove('on'); }, { passive:true });
+})();
+</script>
+<!-- ===== fin enlaces a proyectos ===== -->
+
+
+<!-- ===== Bus: pista de circuito que conecta las secciones ===== -->
+<style>
+#tj-bus{
+  position:fixed; left:26px; top:50%; transform:translateY(-50%);
+  z-index:40; pointer-events:none;
+  opacity:0; transition:opacity .6s ease;
+}
+#tj-bus.on{ opacity:1 }
+/* No hay sitio en pantallas estrechas o bajas: se oculta del todo. */
+@media (max-width:1180px), (max-height:600px){ #tj-bus{ display:none } }
+
+#tj-bus .pad{ pointer-events:auto; cursor:pointer }
+#tj-bus .halo{ opacity:0; transition:opacity .3s ease }
+#tj-bus .pad.act .halo{ opacity:1 }
+#tj-bus .nucleo{ transition:fill .3s ease, r .3s ease }
+#tj-bus .et{
+  fill:oklch(0.62 0.02 240);
+  font-family:'Space Mono',monospace; font-size:8.5px; letter-spacing:.14em;
+  opacity:0; transition:opacity .25s ease, fill .25s ease;
+}
+#tj-bus .pad.act .et, #tj-bus .pad:hover .et{ opacity:1 }
+#tj-bus .pad.act .et{ fill:oklch(0.86 0.13 195) }
+
+@media (prefers-reduced-motion:reduce){
+  #tj-bus, #tj-bus *{ transition:none !important }
+}
+</style>
+<script>
+(function(){
+  var NODOS = [
+    { sel:'#top',        et:'INICIO'    },
+    { sel:'#servicios',  et:'SERVICIOS' },
+    { sel:'#experiencia',et:'EXPERIENCIA' },
+    { sel:'#proyectos',  et:'PROYECTOS' },
+    { sel:'#ocr',        et:'OCR'       },
+    { sel:'#proceso',    et:'PROCESO'   },
+    { sel:'#stack',      et:'STACK'     },
+    { sel:'ultima',      et:'CONTACTO'  }
+  ];
+  var NS = 'http://www.w3.org/2000/svg';
+  var PASO = 62, X = 17, JOG = 7, ARRIBA = 16;
+  var bus = null, pads = [], camino = null, largo = 0, secciones = [];
+
+  function resolver(){
+    var secs = document.querySelectorAll('section');
+    if(secs.length < 3) return false;
+    var out = [];
+    for(var i = 0; i < NODOS.length; i++){
+      var el = NODOS[i].sel === 'ultima' ? secs[secs.length - 1]
+                                         : document.querySelector(NODOS[i].sel);
+      if(!el) return false;
+      out.push(el);
+    }
+    secciones = out;
+    return true;
+  }
+
+  // Trazado con codos a 45 grados, como una pista de PCB de verdad.
+  function trazar(n){
+    var d = 'M ' + X + ' 0';
+    for(var i = 0; i < n; i++){
+      var y = ARRIBA + i * PASO;
+      var lado = (i % 2 === 0) ? 1 : -1;
+      d += ' L ' + X + ' ' + (y - 11);
+      d += ' L ' + (X + lado * JOG) + ' ' + (y - 4);
+      d += ' L ' + (X + lado * JOG) + ' ' + (y + 4);
+      d += ' L ' + X + ' ' + (y + 11);
+    }
+    d += ' L ' + X + ' ' + (ARRIBA + (n - 1) * PASO + 34);
+    return d;
+  }
+
+  function construir(){
+    if(bus || !resolver()) return;
+    var n = secciones.length;
+    var alto = ARRIBA + (n - 1) * PASO + 34;
+
+    bus = document.createElementNS(NS, 'svg');
+    bus.id = 'tj-bus';
+    bus.setAttribute('width', '150');
+    bus.setAttribute('height', String(alto));
+    bus.setAttribute('viewBox', '0 0 150 ' + alto);
+    bus.setAttribute('aria-hidden', 'true');
+
+    var d = trazar(n);
+    var base = document.createElementNS(NS, 'path');
+    base.setAttribute('d', d);
+    base.setAttribute('fill', 'none');
+    base.setAttribute('stroke', 'oklch(0.32 0.02 240)');
+    base.setAttribute('stroke-width', '1.5');
+    bus.appendChild(base);
+
+    camino = document.createElementNS(NS, 'path');
+    camino.setAttribute('d', d);
+    camino.setAttribute('fill', 'none');
+    camino.setAttribute('stroke', 'url(#tjGrad)');
+    camino.setAttribute('stroke-width', '1.8');
+    camino.setAttribute('stroke-linecap', 'round');
+
+    var defs = document.createElementNS(NS, 'defs');
+    var g = document.createElementNS(NS, 'linearGradient');
+    g.id = 'tjGrad'; g.setAttribute('x1','0'); g.setAttribute('y1','0');
+    g.setAttribute('x2','0'); g.setAttribute('y2','1');
+    [['0%','#2563eb'],['100%','#22d3ee']].forEach(function(p){
+      var s = document.createElementNS(NS,'stop');
+      s.setAttribute('offset', p[0]); s.setAttribute('stop-color', p[1]);
+      g.appendChild(s);
+    });
+    defs.appendChild(g); bus.appendChild(defs); bus.appendChild(camino);
+
+    for(var i = 0; i < n; i++){
+      var y = ARRIBA + i * PASO;
+      var pad = document.createElementNS(NS, 'g');
+      pad.setAttribute('class', 'pad');
+
+      var halo = document.createElementNS(NS, 'circle');
+      halo.setAttribute('class','halo');
+      halo.setAttribute('cx', X); halo.setAttribute('cy', y); halo.setAttribute('r','9');
+      halo.setAttribute('fill','none');
+      halo.setAttribute('stroke','#22d3ee'); halo.setAttribute('stroke-width','1');
+      halo.setAttribute('opacity','0');
+      pad.appendChild(halo);
+
+      var anillo = document.createElementNS(NS, 'circle');
+      anillo.setAttribute('cx', X); anillo.setAttribute('cy', y); anillo.setAttribute('r','5');
+      anillo.setAttribute('fill','oklch(0.15 0.02 240)');
+      anillo.setAttribute('stroke','oklch(0.40 0.02 240)');
+      anillo.setAttribute('stroke-width','1.4');
+      pad.appendChild(anillo);
+
+      var nucleo = document.createElementNS(NS, 'circle');
+      nucleo.setAttribute('class','nucleo');
+      nucleo.setAttribute('cx', X); nucleo.setAttribute('cy', y); nucleo.setAttribute('r','2');
+      nucleo.setAttribute('fill','oklch(0.40 0.02 240)');
+      pad.appendChild(nucleo);
+
+      var et = document.createElementNS(NS, 'text');
+      et.setAttribute('class','et');
+      et.setAttribute('x', X + 16); et.setAttribute('y', y + 3);
+      et.textContent = NODOS[i].et;
+      pad.appendChild(et);
+
+      (function(idx){
+        pad.addEventListener('click', function(){
+          secciones[idx].scrollIntoView({ behavior:'smooth', block:'start' });
+        });
+      })(i);
+
+      bus.appendChild(pad);
+      pads.push({ g: pad, nucleo: nucleo, anillo: anillo, y: y });
+    }
+
+    document.body.appendChild(bus);
+    largo = camino.getTotalLength();
+    camino.style.strokeDasharray = largo;
+    camino.style.strokeDashoffset = largo;
+    requestAnimationFrame(function(){ bus.classList.add('on'); });
+    actualizar();
+  }
+
+  function actualizar(){
+    if(!bus || !pads.length) return;
+    var doc = document.documentElement;
+    var max = doc.scrollHeight - innerHeight;
+    var p = max > 0 ? Math.min(Math.max(scrollY / max, 0), 1) : 0;
+    camino.style.strokeDashoffset = String(largo * (1 - p));
+
+    // la seccion activa es la ultima cuyo inicio ya paso el tercio superior
+    var act = 0, marca = scrollY + innerHeight * 0.34;
+    for(var i = 0; i < secciones.length; i++){
+      if(secciones[i].getBoundingClientRect().top + scrollY <= marca) act = i;
+    }
+    for(var j = 0; j < pads.length; j++){
+      var on = j <= act;
+      pads[j].g.classList.toggle('act', j === act);
+      pads[j].nucleo.setAttribute('fill', on ? '#22d3ee' : 'oklch(0.40 0.02 240)');
+      pads[j].anillo.setAttribute('stroke', on ? 'oklch(0.55 0.10 195)' : 'oklch(0.40 0.02 240)');
+    }
+  }
+
+  var pedido = false;
+  function alScroll(){
+    if(pedido) return;
+    pedido = true;
+    requestAnimationFrame(function(){ pedido = false; actualizar(); });
+  }
+
+  construir();
+  // <x-dc> re-renderiza despues de cargar: se reintenta hasta que existan las
+  // secciones, y se vuelven a resolver por si cambiaron los nodos.
+  var mo = new MutationObserver(function(){
+    if(!bus) construir();
+    else if(resolver()) actualizar();
+  });
+  mo.observe(document.documentElement, { childList:true, subtree:true });
+  setTimeout(function(){ mo.disconnect(); }, 12000);
+
+  addEventListener('scroll', alScroll, { passive:true });
+  addEventListener('resize', function(){ if(resolver()) actualizar(); }, { passive:true });
+})();
+</script>
+<!-- ===== fin bus ===== -->
+
+
+<!-- ===== Demo en secuencia sobre la captura del proyecto ===== -->
+<style>
+[data-tj-demo]{ position:relative; }
+[data-tj-demo] .tj-fr{
+  position:absolute; inset:0; width:100%; height:100%;
+  /* contain, no cover: son capturas apaisadas dentro de un hueco casi
+     cuadrado, y recortarlas dejaba la interfaz ilegible */
+  object-fit:contain; object-position:center; background:#05070a;
+  opacity:0; transition:opacity .55s ease; pointer-events:none;
+}
+[data-tj-demo] .tj-fr.on{ opacity:1 }
+
+/* indicador de pasos, abajo a la izquierda de la captura */
+[data-tj-demo] .tj-pasos{
+  position:absolute; left:14px; bottom:14px; display:flex; gap:6px;
+  padding:7px 10px; border-radius:999px;
+  background:rgba(5,7,10,.62); backdrop-filter:blur(6px);
+  pointer-events:none; opacity:0; transition:opacity .4s ease;
+}
+[data-tj-demo].tj-corriendo .tj-pasos{ opacity:1 }
+[data-tj-demo] .tj-pasos i{
+  width:6px; height:6px; border-radius:50%;
+  background:oklch(0.45 0.02 240); transition:background .35s ease, width .35s ease;
+}
+[data-tj-demo] .tj-pasos i.act{ background:#22d3ee; width:16px; border-radius:3px }
+
+/* etiqueta de que esto es una grabacion, no un montaje */
+[data-tj-demo] .tj-sello{
+  position:absolute; right:14px; top:14px;
+  font-family:'Space Mono',monospace; font-size:9px; letter-spacing:.16em;
+  color:oklch(0.88 0.02 240); background:rgba(5,7,10,.62);
+  backdrop-filter:blur(6px); padding:6px 10px; border-radius:999px;
+  pointer-events:none; opacity:0; transition:opacity .4s ease;
+}
+[data-tj-demo].tj-corriendo .tj-sello{ opacity:1 }
+
+/* Las laminas de DIEF traen el titulo del paso pintado dentro del propio JPG,
+   asi que no hay nodo con el que alinear la chapa: hay que dejarle sitio a
+   mano. Barriendo los cuatro JPG, a la derecha del 25% del ancho no hay un
+   solo pixel con tinta por encima de y=84 de 860, o sea del 9,77% del alto;
+   el titulo empieza justo ahi y en el paso 2 llega al 90% del ancho. Anclada
+   a top:14px la chapa caia dentro de esa franja y se comia las ultimas
+   palabras en los pasos 2, 3 y 4. Aqui sube al hueco de encima, que mide
+   9,77% del alto: con 18px de chapa a 4px del borde sobra en todo el rango
+   en el que manda esta regla (>600px, la caja nunca baja de 460px de ancho).
+   El "PASO N / 4" vive pegado a la izquierda y no llega hasta aqui. */
+[data-tj-demo="DIEF"] .tj-sello{
+  top:4px; right:10px; white-space:nowrap;
+  font-size:8px; letter-spacing:.11em; padding:3px 8px;
+}
+
+@media (prefers-reduced-motion:reduce){
+  [data-tj-demo] .tj-fr{ transition:none }
+}
+</style>
+<script>
+(function(){
+  var DEMOS = {
+    // El paso 2 de Mecanix ensena una ficha de cliente rellena: nombre, cedula,
+    // telefono y placa. Bajo una chapa que decia solo "APP REAL EN USO"
+    // cualquiera lee eso como datos de una persona de verdad. Se dice de donde
+    // salen, igual que en DIEF.
+    'MECANIX':   { sello:'APP REAL · DATOS DE EJEMPLO', fotos:['demo/mecanix-1.jpg','demo/mecanix-2.jpg','demo/mecanix-3.jpg','demo/mecanix-4.jpg'] },
+    'FARMALITE': { sello:'APP REAL EN USO', fotos:['demo/farmalite-1.jpg','demo/farmalite-2.jpg','demo/farmalite-3.jpg','demo/farmalite-4.jpg'] },
+    'DIEF':      { sello:'SALIDA REAL · DATOS DE EJEMPLO', fotos:['demo/dief-1.jpg','demo/dief-2.jpg','demo/dief-3.jpg','demo/dief-4.jpg'] }
+  };
+  var LAPSO = 2300;
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function montar(cont, demo){
+    var urls = demo.fotos;
+    for(var i = 0; i < urls.length; i++){
+      var im = document.createElement('img');
+      im.className = 'tj-fr'; im.src = urls[i]; im.alt = '';
+      im.loading = 'lazy'; im.decoding = 'async';
+      cont.appendChild(im);
+    }
+    var pasos = document.createElement('div');
+    pasos.className = 'tj-pasos';
+    for(var j = 0; j <= urls.length; j++) pasos.appendChild(document.createElement('i'));
+    cont.appendChild(pasos);
+    var sello = document.createElement('div');
+    sello.className = 'tj-sello'; sello.textContent = demo.sello;
+    cont.appendChild(sello);
+    cont.dataset.tjIdx = '0';
+    if(!reduce) cont.classList.add('tj-corriendo');
+    pintar(cont);
+  }
+
+  // El indice vive en el DOM (data-tj-idx), no en una variable: <x-dc> clona
+  // el nodo al re-renderizar y el clon debe seguir donde estaba.
+  function pintar(cont){
+    var fr = cont.querySelectorAll('.tj-fr');
+    var pt = cont.querySelectorAll('.tj-pasos i');
+    var idx = parseInt(cont.dataset.tjIdx || '0', 10);
+    for(var k = 0; k < fr.length; k++) fr[k].classList.toggle('on', idx === k + 1);
+    for(var p = 0; p < pt.length; p++) pt[p].classList.toggle('act', p === idx);
+  }
+
+  function revisar(){
+    for(var clave in DEMOS){
+      var tarjetas = document.querySelectorAll('[data-tj-rev]');
+      for(var i = 0; i < tarjetas.length; i++){
+        if(tarjetas[i].textContent.toUpperCase().indexOf(clave) < 0) continue;
+        var cont = tarjetas[i].querySelector('[data-tj-tilt]');
+        if(!cont || cont.hasAttribute('data-tj-demo')) continue;
+        // el valor es la clave del demo: el CSS lo necesita para tratar a DIEF
+        // aparte, porque sus laminas llevan el titulo del paso pintado dentro
+        cont.setAttribute('data-tj-demo', clave);
+        montar(cont, DEMOS[clave]);
+      }
+    }
+  }
+
+  revisar();
+  var mo = new MutationObserver(revisar);
+  mo.observe(document.documentElement, { childList:true, subtree:true });
+  setTimeout(function(){ mo.disconnect(); }, 12000);
+
+  // Un solo temporizador global que en cada turno vuelve a consultar el
+  // documento. Guardar el contenedor en un closure fallaba: el nodo original
+  // acababa desconectado y el intervalo se quedaba pintando un nodo muerto.
+  if(reduce || window.__tjDemoTick) return;
+  window.__tjDemoTick = setInterval(function(){
+    var conts = document.querySelectorAll('[data-tj-demo]');
+    for(var i = 0; i < conts.length; i++){
+      var c = conts[i];
+      var r = c.getBoundingClientRect();
+      if(!(r.width > 0 && r.bottom > 0 && r.top < innerHeight)) continue;
+      var n = c.querySelectorAll('.tj-fr').length;
+      if(!n) continue;
+      c.dataset.tjIdx = String((parseInt(c.dataset.tjIdx || '0', 10) + 1) % (n + 1));
+      pintar(c);
+    }
+  }, LAPSO);
+})();
+</script>
+
+<!-- ===== fin demo en secuencia ===== -->
+
+
+
+<!-- ===== Ajustes para pantallas pequenas ===== -->
+<style>
+/* ===== Ajustes para pantallas pequenas =====
+   Medido con Chrome a 360, 375, 390, 430, 768, 1024, 1280 y 1440 px.
+   Fallos que corrige:
+     - el h1 del hero (56px fijos) se salia hasta 79px en todo movil
+     - 'Trabajemos juntos' (44px) se salia hasta 149px
+     - min-width 320px/300px en las columnas de cada proyecto, con solo
+       ~280px utiles: la captura quedaba cortada por la derecha
+     - cuatro metricas en una rejilla de 4 columnas dentro de 280px
+     - las capturas apaisadas dejaban media caja en negro
+   Solo se reduce: por encima de 600px no cambia nada.
+   Sin comillas dobles: esto viaja dentro de una cadena JSON. */
+
+/* --- tipografia fluida; el clamp nunca supera el tamano original --- */
+[style*='font-size: 56px']{ font-size:clamp(30px,10.4vw,56px) !important; }
+[style*='font-size: 44px']{ font-size:clamp(23px,8.2vw,44px) !important; }
+[style*='font-size: 38px']{ font-size:clamp(22px,7.2vw,38px) !important; }
+[style*='font-size: 28px']{ font-size:clamp(18px,5.4vw,28px) !important; }
+[style*='font-size: 26px']{ font-size:clamp(18px,5.2vw,26px) !important; }
+/* ninguna palabra larga debe desbordar aunque el clamp se quede corto */
+h1, h2, h3{ overflow-wrap:break-word; }
+
+/* --- las cajas de captura miden 340px de alto fijos y las secuencias son
+   mas apaisadas: sobraban hasta 114px de negro. Con aspect-ratio la caja
+   sigue la proporcion de su propia secuencia. Se distinguen por el estilo
+   en linea (la de FarmaLite lleva object-position; la de DIEF no) para que
+   la regla no dependa de que el JS haya montado ya los fotogramas. --- */
+[data-tj-tilt] img[style*='height: 340px'][style*='object-position']{
+  height:auto !important; aspect-ratio:1921 / 992;
+}
+[data-tj-tilt] img[style*='height: 340px']:not([style*='object-position']){
+  height:auto !important; aspect-ratio:1400 / 860;
+}
+
+@media (max-width:600px){
+  /* 40px de margen a cada lado dejaban 280px de contenido en un movil de 360 */
+  [style*='max-width: 1160px']{ padding-left:20px !important; padding-right:20px !important; }
+
+  /* los minimos de las dos columnas eran mayores que el ancho disponible */
+  [style*='min-width: 320px'], [style*='min-width: 300px']{ min-width:0 !important; }
+
+  /* cuatro columnas daban celdas de 53px */
+  [style*='grid-template-columns: repeat(4, 1fr)']{
+    grid-template-columns:repeat(2,1fr) !important; gap:14px !important;
+  }
+
+  /* la de Mecanix es vertical y a 420px ocupaba pantalla y media */
+  [data-tj-tilt] img[style*='height: 420px']{ height:clamp(240px,78vw,420px) !important; }
+
+  /* las filas de experiencia se apilan: el filete y la sangria de la columna
+     derecha se quedan huerfanos y se comen 29 de los 335 px utiles */
+  #experiencia [data-tj-rev] > div:last-child{
+    border-left:0 !important; padding-left:0 !important;
+  }
+
+  /* la chapa del reproductor mide lo mismo siempre; en una tarjeta de 335px
+     tapaba el titulo de la lamina. Abajo a la derecha no pisa nada. */
+  [data-tj-demo] .tj-sello{
+    top:auto; bottom:12px; right:12px;
+    font-size:8px; letter-spacing:.10em; padding:5px 8px;
+  }
+
+
+  /* la chapa paso de 24 a 44 caracteres; se deja envolver en dos renglones */
+  [style*='border-radius: 999px'][style*='padding: 6px 14px']{
+    display:flex !important; align-items:flex-start !important;
+    border-radius:14px !important; padding:9px 14px !important;
+  }
+  [style*='border-radius: 999px'][style*='padding: 6px 14px'] span:first-child{
+    flex:0 0 7px; margin-top:6px;
+  }
+  [style*='border-radius: 999px'][style*='padding: 6px 14px'] span:last-child{
+    line-height:1.45;
+  }
+}
+
+/* --- area de toque comoda donde se pulsa de verdad --- */
+@media (pointer:coarse){
+  nav a{ padding:6px 0; }
+  a[style='font-size: 16px;']{ display:inline-block; padding:7px 0; }
+}
+
+
+/* ===== Segunda tanda: recortes por dentro y pantallas de menos de 344px =====
+
+   1. La foto del hero era una caja rigida (flex:0 0 340px + width:340px). Por
+      debajo de 344px de pantalla se salia por la derecha: en un telefono con
+      el zoom de pantalla activado se veia cortada.
+   2. Las portadas de BarrioYa y Monaco son capturas de web verticales metidas
+      en una caja de 468px fijos con object-fit:cover. En movil recortaba por
+      los lados y partia el logo y el titular; en escritorio cortaba por abajo.
+   3. Las rejillas de servicios y testimonios pedian columnas de 220-280px
+      cuando en un Fold cerrado solo hay 240px.                              */
+
+/* --- 1. la foto del hero encoge con la pantalla --- */
+[style*='flex: 0 0 340px']{ flex:0 1 340px !important; min-width:0 !important; }
+[style*='width: 340px'][style*='height: 400px']{
+  width:100% !important; max-width:340px !important;
+  height:auto !important; aspect-ratio:340 / 400;
+}
+
+/* --- 2. las capturas de sitio en vivo se ven enteras, sin recorte ---
+   El <a> es un hermano del <img>, no lo envuelve, asi que se apunta al
+   contenedor con :has(). Los dos href son estaticos, no los monta el JS. */
+[data-tj-tilt]:has(a[href*='barrioya']) img{
+  height:auto !important; aspect-ratio:1220 / 1531;
+}
+[data-tj-tilt]:has(a[href*='monaco']) img{
+  height:auto !important; aspect-ratio:1100 / 1180;
+}
+
+@media (max-width:380px){
+  /* --- 3. una sola columna cuando no caben dos --- */
+  [style*='minmax(280px'], [style*='minmax(240px'],
+  [style*='minmax(230px'], [style*='minmax(220px']{
+    grid-template-columns:1fr !important;
+  }
+  /* el relleno de 32px se comia un octavo del ancho util */
+  [style*='border-radius: 14px'][style*='padding: 32px']{ padding:22px !important; }
+}
+</style>
+<!-- ===== fin ajustes ===== -->
+
+
+<!-- ===== Orden de lectura ===== -->
+<style>
+/* Las tarjetas alternan el lado de la captura. Antes eso se lograba
+   invirtiendo el orden de los hijos en el DOM, asi que en DIEF, MECANIX y
+   MONACO la chapa de la captura quedaba antes del nombre del proyecto en el
+   orden de lectura: un lector de pantalla, un copiar-pegar o el parser de un
+   ATS recibian SALIDA REAL - DATOS DE EJEMPLO antes que UIS-DIEF.
+   Ahora el texto va siempre primero en el DOM y el lado se decide con order,
+   que es puramente visual y no toca el empaquetado del espacio sobrante
+   (row-reverse si lo tocaba: corria las columnas 52px). */
+[data-tj-rev][data-tj-img-izq] > [data-tj-tilt]{ order:-1; }
+
+/* La entrada de cada mitad sigue el lado VISUAL, no el indice en el DOM.
+   Con el texto de primero, los desplazamientos y el retardo van al reves,
+   para que la captura siga entrando primero y desde su propio lado. */
+html.tj-rev-ready [data-tj-rev][data-tj-img-izq] > div:nth-child(1){
+  transform:translate3d(26px,26px,0) rotateY(-5deg); transition-delay:.13s;
+}
+html.tj-rev-ready [data-tj-rev][data-tj-img-izq] > div:nth-child(2){
+  transform:translate3d(-26px,26px,0) rotateY(5deg); transition-delay:0s;
+}
+/* debe ganarle a las dos de arriba cuando la tarjeta ya entro */
+html.tj-rev-ready [data-tj-rev][data-tj-img-izq].tj-in > div{ transform:none; }
+</style>
+
+
+<!-- ===== Capa de animaciones =====
+     Todo gira alrededor de lo que hace Luis: leer documentos y ordenarlos.
+
+     1. El nombre se descifra letra a letra al abrirse la cortina de la intro,
+        con una barra de escaneo que lo recorre, y la foto recibe el mismo
+        barrido. Es el OCR leyendote a ti.
+     2. Debajo, una linea de maquina de escribir va rotando las especialidades.
+     3. Un resplandor tenue sigue al raton por toda la pagina.
+     4. Los titulares de seccion se descubren de izquierda a derecha al entrar.
+     5. Los botones principales se dejan atraer un poco por el cursor.
+     6. El panel "Dentro del OCR" se recorre solo mientras esta a la vista,
+        con una barrita de progreso en el campo activo y un barrido sobre el
+        texto crudo, hasta que el visitante toca algo: entonces manda el.
+
+     Reglas comunes: con prefers-reduced-motion no se mueve nada (la maquina de
+     escribir se queda quieta en la primera frase); el resplandor y los
+     magneticos solo con raton de verdad; y como <x-dc> re-renderiza la pagina
+     al poco de cargar, nada guarda referencias a nodos: todo se vuelve a
+     consultar en el documento, igual que en el resto de modulos. ===== -->
+<style>
+/* 1. nombre que se descifra, y la foto a la vez */
+[data-tj-name].tj-descifrando{ position:relative; }
+[data-tj-name] .tj-pal{ display:inline-block; white-space:nowrap; }
+[data-tj-name] .tj-ch{ display:inline-block; }
+[data-tj-name] .tj-ch.tj-ruido{ color:oklch(0.78 0.15 195); opacity:.72; }
+[data-tj-name].tj-descifrando::after{
+  content:''; position:absolute; top:-4%; bottom:-4%; left:0; width:2px; pointer-events:none;
+  background:linear-gradient(180deg, transparent, oklch(0.88 0.14 195), transparent);
+  box-shadow:0 0 16px 2px oklch(0.78 0.15 195 / .55);
+  animation:tjBarre var(--tj-dur,1250ms) cubic-bezier(.45,0,.3,1) forwards;
+}
+@keyframes tjBarre{ 0%{ left:0; opacity:0 } 8%{ opacity:1 } 90%{ opacity:1 } 100%{ left:100%; opacity:0 } }
+
+[data-tj-foto]{ position:relative; }
+[data-tj-foto].tj-escaneando::after{
+  content:''; position:absolute; left:0; right:0; top:0; height:30%; pointer-events:none;
+  background:linear-gradient(180deg, transparent, oklch(0.78 0.15 195 / .2) 85%, oklch(0.9 0.12 195 / .85) 100%);
+  animation:tjFoto 1.25s cubic-bezier(.45,0,.3,1) forwards;
+}
+@keyframes tjFoto{ 0%{ transform:translateY(-100%); opacity:0 } 10%{ opacity:1 } 88%{ opacity:1 } 100%{ transform:translateY(340%); opacity:0 } }
+
+/* 2. maquina de escribir */
+[data-tj-type] .tj-caret{
+  display:inline-block; width:.55em; height:1.05em; margin-left:3px; vertical-align:-3px;
+  background:currentColor; animation:tjCaret 1.05s steps(1) infinite;
+}
+@keyframes tjCaret{ 50%{ opacity:0 } }
+
+/* 3. resplandor que sigue al raton. Va por encima del contenido porque hay un
+   contenedor con fondo opaco sobre el body que lo taparia; por debajo del menu
+   (z-index 50), sin capturar clics, y se mueve solo con transform */
+#tj-glow{
+  position:fixed; left:0; top:0; width:560px; height:560px; border-radius:50%;
+  pointer-events:none; z-index:40; will-change:transform;
+  background:radial-gradient(circle, oklch(0.78 0.15 195 / .085), oklch(0.78 0.15 195 / .03) 38%, transparent 68%);
+  opacity:0; transition:opacity .6s ease;
+}
+#tj-glow.on{ opacity:1; }
+
+/* 4. titulares que se descubren. Solo se ocultan cuando el JS marca el
+   documento: sin JS, o si algo falla, se ven de siempre */
+html.tj-h2-listo section h2{
+  clip-path:inset(-25% 100% -25% 0);
+  transition:clip-path 1.05s cubic-bezier(.65,0,.25,1);
+}
+html.tj-h2-listo section h2.tj-h2-in{ clip-path:inset(-25% -6% -25% 0); }
+/* el rotulo de encima (SERVICIOS, PROYECTOS...) sube un poco antes */
+html.tj-h2-listo section div:has(+ h2){ transition:opacity .6s ease, transform .6s cubic-bezier(.2,.7,.3,1); }
+html.tj-h2-listo section div:has(+ h2:not(.tj-h2-in)){ opacity:0; transform:translateY(10px); }
+
+/* 5. botones magneticos: se usa la propiedad translate, no transform, para
+   no pisar ningun transform que el boton pueda tener */
+@media (hover:hover) and (pointer:fine){
+  [data-tj-mag]{ transition:translate .35s cubic-bezier(.2,.7,.3,1), scale .15s ease; }
+  [data-tj-mag]:active{ scale:.97; }
+}
+
+/* 6. recorrido automatico del panel del OCR */
+[data-ocr] [data-ocr-campo]{ position:relative; overflow:hidden; }
+[data-ocr].tj-auto [data-ocr-campo].tj-prog::after{
+  content:''; position:absolute; left:0; right:0; bottom:0; height:2px; transform-origin:left center;
+  background:linear-gradient(90deg, oklch(0.78 0.15 195), oklch(0.78 0.15 150));
+  animation:tjProg var(--tj-paso,2800ms) linear forwards;
+}
+[data-ocr].tj-auto.tj-pausa [data-ocr-campo].tj-prog::after{ animation-play-state:paused; }
+@keyframes tjProg{ from{ transform:scaleX(0) } to{ transform:scaleX(1) } }
+
+[data-ocr-cols] > div:first-child{ position:relative; }
+.tj-ocr-barrido{ position:absolute; left:0; right:0; pointer-events:none; overflow:hidden; }
+.tj-ocr-barrido i{
+  position:absolute; left:0; right:0; top:0; height:2px;
+  background:linear-gradient(90deg, transparent, oklch(0.88 0.14 195), transparent);
+  box-shadow:0 0 12px oklch(0.78 0.15 195 / .7);
+  animation:tjOcrBarre .85s cubic-bezier(.45,0,.3,1) forwards;
+}
+@keyframes tjOcrBarre{ 0%{ top:0; opacity:0 } 10%{ opacity:1 } 85%{ opacity:1 } 100%{ top:100%; opacity:0 } }
+
+@media (prefers-reduced-motion:reduce){
+  [data-tj-type] .tj-caret{ animation:none; }
+  #tj-glow, .tj-ocr-barrido{ display:none !important; }
+}
+</style>
+<script>
+(function(){
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fino = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  function idioma(){ return document.documentElement.lang === 'en' ? 'en' : 'es'; }
+
+  /* ---------- 1. nombre que se descifra ---------- */
+  var MAY = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ#%&*', MIN = 'abcdefghijklmnopqrstuvwxyz0123456789';
+  function azar(c){
+    var set = (c !== c.toLowerCase()) ? MAY : MIN;
+    return set.charAt(Math.floor(Math.random() * set.length));
+  }
+
+  function descifrar(){
+    var h = document.querySelector('[data-tj-name]');
+    if(!h || h.hasAttribute('data-tj-hecho')) return;
+    var txt = h.firstChild;
+    if(!txt || txt.nodeType !== 3 || h.childNodes.length !== 1) return;
+    var fin = txt.nodeValue;
+    var hr = h.getBoundingClientRect();
+    if(!hr.width) return;
+    h.setAttribute('data-tj-hecho', '');
+
+    // Cada letra se mide en su sitio real, con el kerning de verdad, ANTES de
+    // tocar nada. Asi cada hueco mide lo mismo que la letra final, los cortes
+    // de linea no cambian y al devolver el texto no hay ni un salto.
+    var rango = document.createRange(), med = [];
+    for(var i = 0; i < fin.length; i++){
+      rango.setStart(txt, i); rango.setEnd(txt, i + 1);
+      var r = rango.getBoundingClientRect();
+      med.push({ w: r.width, x: hr.width ? (r.left + r.width / 2 - hr.left) / hr.width : 0 });
+    }
+
+    h.style.minHeight = h.offsetHeight + 'px';
+    h.setAttribute('aria-label', fin);
+    var frag = document.createDocumentFragment(), letras = [], pal = null;
+    for(var k = 0; k < fin.length; k++){
+      var c = fin.charAt(k);
+      if(c === ' '){ frag.appendChild(document.createTextNode(' ')); pal = null; continue; }
+      if(!pal){
+        pal = document.createElement('span'); pal.className = 'tj-pal';
+        pal.setAttribute('aria-hidden', 'true'); frag.appendChild(pal);
+      }
+      var s = document.createElement('span');
+      s.className = 'tj-ch tj-ruido'; s.style.width = med[k].w + 'px'; s.textContent = azar(c);
+      pal.appendChild(s);
+      letras.push({ el: s, c: c, x: med[k].x });
+    }
+    h.textContent = ''; h.appendChild(frag);
+
+    // Se resuelve por posicion horizontal, no por orden de lectura: las dos
+    // lineas del nombre se descifran a la vez, justo cuando pasa la barra.
+    var DUR = 1250, t0 = Date.now();
+    h.style.setProperty('--tj-dur', DUR + 'ms');
+    h.classList.add('tj-descifrando');
+    for(var m = 0; m < letras.length; m++) letras[m].t = t0 + letras[m].x * DUR * 0.92 + Math.random() * 110;
+
+    var acabado = false;
+    var iv = setInterval(function(){
+      var ahora = Date.now(), quedan = 0;
+      for(var q = 0; q < letras.length; q++){
+        var L = letras[q];
+        if(L.listo) continue;
+        if(ahora >= L.t){ L.el.textContent = L.c; L.el.classList.remove('tj-ruido'); L.listo = true; }
+        else { L.el.textContent = azar(L.c); quedan++; }
+      }
+      if(!quedan) terminar();
+    }, 45);
+
+    function terminar(){
+      if(acabado) return;
+      acabado = true;
+      clearInterval(iv);
+      // vuelve el nodo de texto original, tal cual: no quedan spans
+      h.textContent = fin;
+      h.style.minHeight = '';
+      h.removeAttribute('aria-label');
+      setTimeout(function(){ h.classList.remove('tj-descifrando'); }, 250);
+    }
+    setTimeout(terminar, DUR + 1500); // red de seguridad
+  }
+
+  function escanearFoto(){
+    var f = document.querySelector('[data-tj-foto]');
+    if(!f) return;
+    f.classList.add('tj-escaneando');
+    setTimeout(function(){
+      var g = document.querySelector('[data-tj-foto]');
+      if(g) g.classList.remove('tj-escaneando');
+    }, 1500);
+  }
+
+  /* ---------- 2. maquina de escribir ---------- */
+  var FRASES = {
+    es: ['automatización con OCR', 'apps multiplataforma con Flutter', 'sistemas POS que funcionan sin internet', 'páginas web rápidas y a medida', 'IA empresarial con RAG y citas verificadas'],
+    en: ['OCR automation', 'cross-platform apps with Flutter', 'POS systems that work offline', 'fast, custom websites', 'enterprise AI with RAG and verified citations']
+  };
+  // Un solo reloj que siempre escribe el estado actual en el nodo. Si <x-dc>
+  // repone el texto del template, el siguiente tic lo corrige; y el primer
+  // tic ya pone la frase en el idioma que toque.
+  var maq = { i: 0, n: FRASES.es[0].length, fase: 'mostrar', hasta: Infinity };
+  function arrancarMaquina(){ if(!reduce){ maq.hasta = Date.now() + 1200; } }
+  setInterval(function(){
+    if(document.hidden) return;
+    var lista = FRASES[idioma()], frase = lista[maq.i % lista.length], ahora = Date.now();
+    if(maq.n > frase.length) maq.n = frase.length;
+    if(maq.fase === 'mostrar' && ahora >= maq.hasta){ maq.fase = 'borrar'; }
+    else if(maq.fase === 'borrar'){
+      maq.n = Math.max(0, maq.n - 2);
+      if(!maq.n){ maq.fase = 'pausa'; maq.hasta = ahora + 280; }
+    }
+    else if(maq.fase === 'pausa' && ahora >= maq.hasta){
+      maq.i = (maq.i + 1) % lista.length; frase = lista[maq.i]; maq.fase = 'escribir';
+    }
+    else if(maq.fase === 'escribir'){
+      maq.n = Math.min(frase.length, maq.n + 1);
+      if(maq.n === frase.length){ maq.fase = 'mostrar'; maq.hasta = ahora + 1900; }
+    }
+    var el = document.querySelector('[data-tj-type-txt]');
+    var texto = frase.slice(0, maq.n);
+    if(el && el.textContent !== texto) el.textContent = texto;
+  }, 50);
+  document.addEventListener('tj-lang', function(){
+    maq.i = 0; maq.n = FRASES[idioma()][0].length; maq.fase = 'mostrar';
+    maq.hasta = reduce ? Infinity : Date.now() + 1400;
+  });
+
+  /* ---------- arranque de la portada ---------- */
+  // Si la intro esta en pantalla, el nombre se descifra justo cuando se abre
+  // la cortina (empieza a irse a los 2,45 s); si ya se vio, casi enseguida.
+  if(!reduce){
+    var intro = document.getElementById('tj-intro');
+    var introEnPantalla = intro && intro.style.display !== 'none';
+    setTimeout(function(){
+      descifrar();
+      escanearFoto();
+      setTimeout(arrancarMaquina, 1500);
+    }, introEnPantalla ? 2750 : 600);
+  }
+
+  /* ---------- 3. resplandor que sigue al raton ---------- */
+  if(fino && !reduce){
+    var glow = document.createElement('div');
+    glow.id = 'tj-glow';
+    glow.setAttribute('aria-hidden', 'true');
+    var gx = 0, gy = 0, pendiente = false;
+    addEventListener('pointermove', function(e){
+      if(e.pointerType && e.pointerType !== 'mouse') return;
+      gx = e.clientX; gy = e.clientY;
+      if(pendiente) return;
+      pendiente = true;
+      requestAnimationFrame(function(){
+        pendiente = false;
+        if(!glow.isConnected) document.body.appendChild(glow);
+        glow.style.transform = 'translate3d(' + (gx - 280) + 'px,' + (gy - 280) + 'px,0)';
+        glow.classList.add('on');
+      });
+    }, { passive: true });
+    addEventListener('mouseout', function(e){ if(!e.relatedTarget) glow.classList.remove('on'); });
+  }
+
+  /* ---------- 4. titulares que se descubren ---------- */
+  // Aqui NO sirve un IntersectionObserver: Chrome calcula la interseccion
+  // despues de aplicar el clip-path del propio elemento, y un titular recortado
+  // a ancho cero no intersecta nunca, asi que se quedaba oculto para siempre.
+  // getBoundingClientRect da la caja de layout, que el recorte no toca.
+  if(!reduce){
+    var pendH = false;
+    function revisarH(){
+      pendH = false;
+      var hs = document.querySelectorAll('section h2:not(.tj-h2-in)');
+      var limite = innerHeight * 0.88;
+      for(var i = 0; i < hs.length; i++){
+        var r = hs[i].getBoundingClientRect();
+        // Mientras carga, la pagina aun no esta maquetada y las cajas miden
+        // 0x0 con top 0, que pasaria por "en pantalla": se descubrian los
+        // ocho titulares a los 600 ms y el efecto no lo veia nadie.
+        if(!r.width && !r.height) continue;
+        // entra en pantalla, o ya quedo atras (se salto con un ancla o un
+        // scroll rapido): en ambos casos se muestra
+        if(r.top < limite) hs[i].classList.add('tj-h2-in');
+      }
+    }
+    function pedirH(){ if(!pendH){ pendH = true; requestAnimationFrame(revisarH); } }
+    document.documentElement.classList.add('tj-h2-listo');
+    addEventListener('scroll', pedirH, { passive: true });
+    addEventListener('resize', pedirH, { passive: true });
+    pedirH();
+    // <x-dc> sustituye los nodos al poco de cargar: los titulares nuevos
+    // llegan sin la clase y hay que mirarlos aunque nadie haga scroll
+    var moH = new MutationObserver(pedirH);
+    moH.observe(document.documentElement, { childList: true, subtree: true });
+    setTimeout(function(){ moH.disconnect(); pedirH(); }, 12000);
+  }
+
+  /* ---------- 5. botones magneticos ---------- */
+  if(fino && !reduce){
+    var iman = null;
+    document.addEventListener('pointermove', function(e){
+      var el = e.target && e.target.closest ? e.target.closest('[data-tj-mag]') : null;
+      if(iman && iman !== el){ iman.style.translate = ''; iman = null; }
+      if(!el) return;
+      iman = el;
+      var r = el.getBoundingClientRect();
+      var dx = (e.clientX - (r.left + r.width / 2)) / (r.width / 2);
+      var dy = (e.clientY - (r.top + r.height / 2)) / (r.height / 2);
+      el.style.translate = (dx * 6).toFixed(1) + 'px ' + (dy * 5).toFixed(1) + 'px';
+    }, { passive: true });
+  }
+
+  /* ---------- 6. recorrido automatico del panel del OCR ---------- */
+  var ORDEN = ['autor', 'coautores', 'titulo', 'evento', 'issn', 'fecha', 'ruido'];
+  var PASO = 2800;
+  var rec = { parado: false, pausa: false, activo: false, t: 0 };
+
+  function panelOcr(){ return document.querySelector('[data-ocr]'); }
+
+  function barrer(p){
+    if(reduce) return;
+    var col = p.querySelector('[data-ocr-cols] > div');
+    var pre = p.querySelector('pre');
+    if(!col || !pre) return;
+    var caja = pre.parentElement;
+    var viejo = col.querySelector('.tj-ocr-barrido');
+    if(viejo) viejo.remove();
+    var b = document.createElement('div');
+    b.className = 'tj-ocr-barrido';
+    b.setAttribute('aria-hidden', 'true');
+    b.style.top = caja.offsetTop + 'px';
+    b.style.height = caja.offsetHeight + 'px';
+    b.appendChild(document.createElement('i'));
+    col.appendChild(b);
+    setTimeout(function(){ if(b.isConnected) b.remove(); }, 1000);
+  }
+
+  // El texto crudo scrollea en horizontal dentro de su caja. Si el tramo
+  // encendido queda fuera, se desplaza la caja, nunca la pagina.
+  function mostrarTramo(p){
+    var pre = p.querySelector('pre');
+    var s = p.querySelector('[data-ocr-src].ocr-on');
+    if(!pre || !s) return;
+    var caja = pre.parentElement;
+    if(caja.scrollWidth <= caja.clientWidth + 1) return;
+    var cr = caja.getBoundingClientRect(), sr = s.getBoundingClientRect();
+    if(sr.left >= cr.left && sr.right <= cr.right) return;
+    caja.scrollTo({ left: Math.max(0, caja.scrollLeft + (sr.left - cr.left) - 16), behavior: reduce ? 'auto' : 'smooth' });
+  }
+
+  function marcarProgreso(p){
+    var bs = p.querySelectorAll('[data-ocr-campo]');
+    var k = p.getAttribute('data-activo');
+    for(var i = 0; i < bs.length; i++){
+      bs[i].classList.remove('tj-prog');
+      if(bs[i].getAttribute('data-ocr-campo') === k){
+        void bs[i].offsetWidth; // reinicia la animacion de la barrita
+        bs[i].classList.add('tj-prog');
+      }
+    }
+  }
+  function soltarRecorrido(p){
+    p.classList.remove('tj-auto', 'tj-pausa');
+    var bs = p.querySelectorAll('.tj-prog');
+    for(var i = 0; i < bs.length; i++) bs[i].classList.remove('tj-prog');
+  }
+
+  // Este listener va despues del del panel (esta mas abajo en el documento),
+  // asi que cuando corre, el campo ya esta encendido. Los clics sinteticos del
+  // recorrido tienen isTrusted en false; los de una persona lo paran para siempre.
+  document.addEventListener('click', function(e){
+    var b = e.target && e.target.closest ? e.target.closest('[data-ocr-campo]') : null;
+    if(!b) return;
+    var p = b.closest('[data-ocr]');
+    if(!p) return;
+    if(e.isTrusted){ rec.parado = true; soltarRecorrido(p); }
+    barrer(p);
+    mostrarTramo(p);
+  });
+
+  if(!reduce){
+    document.addEventListener('pointerover', function(e){
+      if(e.pointerType && e.pointerType !== 'mouse') return;
+      rec.pausa = !!(e.target && e.target.closest && e.target.closest('[data-ocr]'));
+    }, { passive: true });
+    document.addEventListener('focusin', function(e){
+      if(e.target && e.target.closest && e.target.closest('[data-ocr]')) rec.pausa = true;
+    });
+    document.addEventListener('focusout', function(e){
+      if(e.target && e.target.closest && e.target.closest('[data-ocr]')) rec.pausa = false;
+    });
+
+    setInterval(function(){
+      if(rec.parado || document.hidden) return;
+      var p = panelOcr();
+      if(!p) return;
+      var r = p.getBoundingClientRect();
+      var aLaVista = r.top < innerHeight * 0.7 && r.bottom > innerHeight * 0.3;
+      if(!aLaVista){
+        if(rec.activo){ rec.activo = false; soltarRecorrido(p); }
+        return;
+      }
+      if(!rec.activo || !p.classList.contains('tj-auto')){
+        rec.activo = true; rec.t = 0;
+        p.style.setProperty('--tj-paso', PASO + 'ms');
+        p.classList.add('tj-auto');
+        marcarProgreso(p);
+      }
+      p.classList.toggle('tj-pausa', rec.pausa);
+      if(rec.pausa) return;
+      rec.t += 100;
+      if(rec.t < PASO) return;
+      rec.t = 0;
+      var i = ORDEN.indexOf(p.getAttribute('data-activo'));
+      var sig = p.querySelector('[data-ocr-campo="' + ORDEN[(i + 1) % ORDEN.length] + '"]');
+      if(sig){ sig.click(); marcarProgreso(p); }
+    }, 100);
+  }
+})();
+</script>
+<!-- ===== fin capa de animaciones ===== -->
+
+
+<!-- ===== Movimiento ligado al scroll =====
+     Casi todas las animaciones de la pagina son de entrada: algo aparece y se
+     queda quieto, como una diapositiva. Este modulo anade movimiento CONTINUO,
+     que sigue al scroll mientras se baja y se deshace si se sube:
+
+     1. Las capturas de los proyectos se desplazan a otra velocidad que el
+        texto y se enderezan al cruzar el centro de la pantalla.
+     2. Por el bus lateral viaja la senal: una cabeza encendida en el frente de
+        la pista y paquetes de luz que corren por ella al hacer scroll, en el
+        sentido en que se baja o se sube.
+     3. Detras de la portada, un campo de caracteres sueltos, como texto aun sin
+        leer, que se ordena en palabras alrededor del cursor y al bajar.
+
+     Todo va con translate/rotate/scale (propiedades sueltas que se suman al
+     transform que ya ponen la inclinacion y la entrada, sin pisarlo), dibujo en
+     canvas y un solo manejador de scroll con requestAnimationFrame. Con
+     prefers-reduced-motion no se ejecuta nada. ===== -->
+<style>
+/* 1. capturas de proyecto ligadas al scroll */
+html.tj-mov [data-tj-rev] > [data-tj-tilt]{
+  translate:0 var(--tj-py, 0px);
+  rotate:x var(--tj-rx, 0deg);
+  scale:var(--tj-s, 1);
+}
+
+/* 2. senal en el bus */
+#tj-bus .tj-cabeza-halo{ animation:tjLatido 1.8s ease-in-out infinite; }
+@keyframes tjLatido{ 0%, 100%{ opacity:.35; } 50%{ opacity:.9; } }
+#tj-bus .tj-paquete{ filter:drop-shadow(0 0 3px #22d3ee); }
+
+/* 3. campo de caracteres detras de la portada */
+html.tj-mov #top{ position:relative; }
+html.tj-mov #top > :not(.tj-fondo){ position:relative; z-index:1; }
+.tj-fondo{
+  position:absolute; inset:0; z-index:0; pointer-events:none;
+  -webkit-mask-image:radial-gradient(115% 85% at 50% 45%, #000 40%, transparent 82%);
+          mask-image:radial-gradient(115% 85% at 50% 45%, #000 40%, transparent 82%);
+}
+</style>
+<script>
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  document.documentElement.classList.add('tj-mov');
+  var fino = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var NS = 'http://www.w3.org/2000/svg';
+
+  /* ================= 1. capturas ================= */
+  // Se mide la posicion de MAQUETACION de cada captura, sumando offsetTop por
+  // toda la cadena de offsetParent: no cambia con los transforms, asi que el
+  // propio desplazamiento no realimenta el calculo. (Restar offsetTop de la
+  // captura y de su fila no vale: la fila lleva perspective y Chrome la toma
+  // como offsetParent de la captura, y cada numero se mide desde otro sitio.)
+  function yAbsoluta(el){
+    var y = 0;
+    while(el){ y += el.offsetTop; el = el.offsetParent; }
+    return y;
+  }
+  function capturas(){
+    var vh = innerHeight;
+    var cs = document.querySelectorAll('[data-tj-rev] > [data-tj-tilt]');
+    for(var i = 0; i < cs.length; i++){
+      var img = cs[i], fila = img.parentElement;
+      var rf = fila.getBoundingClientRect();
+      if(rf.bottom < -300 || rf.top > vh + 300) continue;
+      var centro = yAbsoluta(img) - scrollY + img.offsetHeight / 2;
+      // p: -1 entrando por abajo, 0 en el centro, +1 saliendo por arriba
+      var p = (vh / 2 - centro) / (vh / 2 + img.offsetHeight / 2);
+      p = Math.max(-1, Math.min(1, p));
+      var a = Math.abs(p), sg = p < 0 ? -1 : 1;
+      img.style.setProperty('--tj-py', (p * 34).toFixed(1) + 'px');
+      img.style.setProperty('--tj-rx', (-sg * 7 * Math.pow(a, 1.4)).toFixed(2) + 'deg');
+      img.style.setProperty('--tj-s', (1 - 0.05 * Math.pow(a, 1.6)).toFixed(4));
+    }
+  }
+
+  /* ================= 2. senal en el bus ================= */
+  var B = { svg: null, pista: null, largo: 0, cabeza: null, capa: null, acum: 0, ultY: scrollY, paquetes: [], bucle: false };
+
+  function progreso(){
+    // la misma cuenta que usa el bus para iluminar la pista
+    var max = document.documentElement.scrollHeight - innerHeight;
+    return max > 0 ? Math.min(Math.max(scrollY / max, 0), 1) : 0;
+  }
+  function busListo(){
+    var s = document.getElementById('tj-bus');
+    if(!s || getComputedStyle(s).display === 'none') return false;
+    if(B.svg !== s){
+      var ps = s.querySelectorAll('path');
+      if(ps.length < 2) return false;
+      B.svg = s; B.pista = ps[1]; B.largo = B.pista.getTotalLength(); B.paquetes = [];
+      B.capa = document.createElementNS(NS, 'g');
+      B.pista.parentNode.insertBefore(B.capa, B.pista.nextSibling);
+      B.cabeza = document.createElementNS(NS, 'g');
+      var halo = document.createElementNS(NS, 'circle');
+      halo.setAttribute('class', 'tj-cabeza-halo'); halo.setAttribute('r', '6.5'); halo.setAttribute('fill', 'rgba(34,211,238,.35)');
+      var nucleo = document.createElementNS(NS, 'circle');
+      nucleo.setAttribute('r', '2.4'); nucleo.setAttribute('fill', '#e6fdff');
+      B.cabeza.appendChild(halo); B.cabeza.appendChild(nucleo);
+      s.appendChild(B.cabeza);
+    }
+    return true;
+  }
+  function soltarPaquete(sentido){
+    if(B.paquetes.length >= 5) return;
+    var el = document.createElementNS(NS, 'path');
+    el.setAttribute('d', B.pista.getAttribute('d'));
+    el.setAttribute('class', 'tj-paquete');
+    el.setAttribute('fill', 'none'); el.setAttribute('stroke', '#a5f3fc');
+    el.setAttribute('stroke-width', '2.2'); el.setAttribute('stroke-linecap', 'round');
+    el.setAttribute('stroke-dasharray', '12 ' + (B.largo * 2));
+    B.capa.appendChild(el);
+    var cab = B.largo * progreso();
+    // bajando, la senal sale del principio de la pista hacia el frente;
+    // subiendo, vuelve del frente hacia el principio
+    B.paquetes.push({ el: el, pos: sentido > 0 ? 0 : cab, sentido: sentido, t: performance.now() });
+    if(!B.bucle){ B.bucle = true; requestAnimationFrame(moverPaquetes); }
+  }
+  function moverPaquetes(ahora){
+    var cab = B.largo * progreso();
+    for(var i = B.paquetes.length - 1; i >= 0; i--){
+      var k = B.paquetes[i];
+      var dt = Math.min(0.05, (ahora - k.t) / 1000); k.t = ahora;
+      k.pos += k.sentido * 620 * dt;
+      var fin = k.sentido > 0 ? k.pos >= cab - 6 : k.pos <= 0;
+      k.el.setAttribute('stroke-dashoffset', String(-k.pos));
+      if(fin || !k.el.isConnected){ k.el.remove(); B.paquetes.splice(i, 1); }
+    }
+    if(B.paquetes.length) requestAnimationFrame(moverPaquetes); else B.bucle = false;
+  }
+  function senal(){
+    if(!busListo()) return;
+    var pt = B.pista.getPointAtLength(B.largo * progreso());
+    B.cabeza.setAttribute('transform', 'translate(' + pt.x.toFixed(1) + ' ' + pt.y.toFixed(1) + ')');
+    var dy = scrollY - B.ultY; B.ultY = scrollY;
+    if((B.acum > 0) !== (dy > 0)) B.acum = 0;
+    B.acum += dy;
+    // un paquete por cada 220 px de recorrido: rafagas al bajar rapido,
+    // goteo al bajar despacio, nada si no se mueve
+    while(Math.abs(B.acum) >= 220){ soltarPaquete(B.acum > 0 ? 1 : -1); B.acum -= (B.acum > 0 ? 220 : -220); }
+  }
+
+  /* ================= 3. campo de caracteres ================= */
+  var RUIDO = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789#%&*+=<>/|{}[]';
+  var TEXTO = 'OCR · PYTHON · FLUTTER · SUPABASE · SQLITE · PHP · TESSERACT · SELENIUM · DART · JAVASCRIPT · POSTGRESQL · PGVECTOR · RAG · REACT · NEXT.JS · TAILWIND · SHOPIFY · VERCEL · DOCKER · GIT · PWA · NODE.JS · AUTOMATION · ';
+  var F = { cv: null, ctx: null, atlas: null, mapa: {}, cols: 0, filas: 0, cw: 12, ch: 20, dpr: 1,
+            ruido: null, orden: null, umbral: null, s: -1, raton: { x: -1e4, y: -1e4, en: false },
+            lenteAnt: null, pedirTodo: false, visible: true };
+  var R = 150;
+
+  function glifos(){
+    var vistos = {}, lista = [];
+    (RUIDO + TEXTO).split('').forEach(function(c){ if(!vistos[c]){ vistos[c] = 1; lista.push(c); } });
+    return lista;
+  }
+
+  function montarFondo(){
+    var top = document.getElementById('top');
+    if(!top) return false;
+    if(F.cv && F.cv.parentNode === top) return true;
+    if(!F.cv){
+      F.cv = document.createElement('canvas');
+      F.cv.className = 'tj-fondo';
+      F.cv.setAttribute('aria-hidden', 'true');
+    }
+    top.insertBefore(F.cv, top.firstChild);
+    medirFondo();
+    return true;
+  }
+
+  function medirFondo(){
+    var top = F.cv.parentNode;
+    var w = top.clientWidth, h = top.clientHeight;
+    if(!w || !h) return;
+    F.dpr = Math.min(2, window.devicePixelRatio || 1);
+    F.cw = fino ? 12 : 14; F.ch = fino ? 20 : 24;
+    F.cols = Math.ceil(w / F.cw); F.filas = Math.ceil(h / F.ch);
+    F.cv.width = Math.round(w * F.dpr); F.cv.height = Math.round(h * F.dpr);
+    F.cv.style.width = w + 'px'; F.cv.style.height = h + 'px';
+    F.ctx = F.cv.getContext('2d');
+
+    // atlas: cada glifo dibujado una vez, en gris (ruido) y en cian (texto);
+    // luego cada celda es un drawImage, mucho mas barato que un fillText
+    var gs = glifos(), cwd = Math.round(F.cw * F.dpr), chd = Math.round(F.ch * F.dpr);
+    F.atlas = document.createElement('canvas');
+    F.atlas.width = cwd * gs.length; F.atlas.height = chd * 2;
+    var a = F.atlas.getContext('2d');
+    a.font = Math.round(12 * F.dpr) + "px 'Space Mono', monospace";
+    a.textAlign = 'center'; a.textBaseline = 'middle';
+    gs.forEach(function(c, i){
+      F.mapa[c] = i;
+      a.fillStyle = '#94a3b8'; a.fillText(c, i * cwd + cwd / 2, chd / 2);
+      a.fillStyle = '#67e8f9'; a.fillText(c, i * cwd + cwd / 2, chd + chd / 2);
+    });
+
+    var n = F.cols * F.filas;
+    F.ruido = new Uint16Array(n); F.orden = new Uint16Array(n); F.umbral = new Float32Array(n);
+    for(var f = 0; f < F.filas; f++){
+      // cada renglon arranca en otro punto del texto: parecen lineas distintas
+      var desfase = Math.floor(Math.random() * TEXTO.length);
+      for(var c = 0; c < F.cols; c++){
+        var i = f * F.cols + c;
+        F.ruido[i] = F.mapa[RUIDO.charAt(Math.floor(Math.random() * RUIDO.length))];
+        F.orden[i] = F.mapa[TEXTO.charAt((desfase + c) % TEXTO.length)];
+        F.umbral[i] = 0.08 + Math.random() * 0.84;
+      }
+    }
+    F.s = -1;
+    dibujarTodo();
+  }
+
+  // cuanto "lee" la lente en una celda (0 lejos del cursor, 1 en el centro)
+  function lente(i){
+    if(!F.raton.en) return 0;
+    var c = i % F.cols, f = (i / F.cols) | 0;
+    var dx = (c + 0.5) * F.cw - F.raton.x, dy = (f + 0.5) * F.ch - F.raton.y;
+    var d2 = dx * dx + dy * dy;
+    if(d2 >= R * R) return 0;
+    var t = 1 - Math.sqrt(d2) / R;
+    return t * t * (3 - 2 * t);
+  }
+
+  function celda(i, limpiar){
+    var cwd = Math.round(F.cw * F.dpr), chd = Math.round(F.ch * F.dpr);
+    var x = (i % F.cols) * cwd, y = ((i / F.cols) | 0) * chd;
+    if(limpiar) F.ctx.clearRect(x, y, cwd, chd);
+    // dentro de la lente todo se ordena antes (x1,7) y el ruido que queda se
+    // apaga: si no, las letras ordenadas salian salpicadas entre ruido y no se
+    // leia ninguna palabra
+    var l = Math.min(1, lente(i) * 1.7), v = l > F.s ? l : F.s, ctx = F.ctx;
+    if(v > F.umbral[i]){
+      ctx.globalAlpha = l > F.s ? 0.16 + 0.42 * Math.min(1, (v - F.umbral[i]) * 2.5) : 0.13;
+      ctx.drawImage(F.atlas, F.orden[i] * cwd, chd, cwd, chd, x, y, cwd, chd);
+    } else {
+      ctx.globalAlpha = 0.085 * (1 - l);
+      if(ctx.globalAlpha > 0.004) ctx.drawImage(F.atlas, F.ruido[i] * cwd, 0, cwd, chd, x, y, cwd, chd);
+    }
+  }
+
+  function dibujarTodo(){
+    if(!F.ctx) return;
+    F.ctx.clearRect(0, 0, F.cv.width, F.cv.height);
+    for(var i = 0, n = F.cols * F.filas; i < n; i++) celda(i, false);
+  }
+
+  // solo se repinta el cuadrado que cubren la lente vieja y la nueva
+  function dibujarLente(){
+    var cajas = [F.lenteAnt, F.raton.en ? { x: F.raton.x, y: F.raton.y } : null];
+    cajas.forEach(function(k){
+      if(!k) return;
+      var c0 = Math.max(0, Math.floor((k.x - R) / F.cw)), c1 = Math.min(F.cols - 1, Math.ceil((k.x + R) / F.cw));
+      var f0 = Math.max(0, Math.floor((k.y - R) / F.ch)), f1 = Math.min(F.filas - 1, Math.ceil((k.y + R) / F.ch));
+      for(var f = f0; f <= f1; f++) for(var c = c0; c <= c1; c++) celda(f * F.cols + c, true);
+    });
+    F.lenteAnt = F.raton.en ? { x: F.raton.x, y: F.raton.y } : null;
+  }
+
+  function fondoScroll(){
+    if(!montarFondo() || !F.ctx) return;
+    var r = F.cv.parentNode.getBoundingClientRect();
+    F.visible = r.bottom > 0 && r.top < innerHeight;
+    if(!F.visible) return;
+    var avance = Math.max(0, -r.top) / r.height;          // cuanto de la portada ya quedo atras
+    var s = Math.min(1, avance / 0.42);                    // se ordena en el primer 42 %
+    F.cv.style.opacity = String(1 - Math.min(1, Math.max(0, (avance - 0.3) / 0.6)));
+    if(Math.abs(s - F.s) > 0.004){ F.s = s; dibujarTodo(); }
+  }
+
+  // parpadeo: unas pocas letras sueltas cambian solas, como ruido de lectura
+  setInterval(function(){
+    if(document.hidden || !F.ctx || !F.visible) return;
+    if(!F.cv.isConnected){ montarFondo(); return; }
+    for(var k = 0; k < 14; k++){
+      var i = Math.floor(Math.random() * F.cols * F.filas);
+      F.ruido[i] = F.mapa[RUIDO.charAt(Math.floor(Math.random() * RUIDO.length))];
+      celda(i, true);
+    }
+  }, 90);
+
+  if(fino){
+    var pendLente = false;
+    addEventListener('pointermove', function(e){
+      if(!F.cv || !F.ctx) return;
+      var r = F.cv.getBoundingClientRect();
+      var en = e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom;
+      F.raton = { x: e.clientX - r.left, y: e.clientY - r.top, en: en };
+      if(pendLente || (!en && !F.lenteAnt)) return;
+      pendLente = true;
+      requestAnimationFrame(function(){ pendLente = false; dibujarLente(); });
+    }, { passive: true });
+  }
+
+  /* ================= un solo reloj para el scroll ================= */
+  var pedido = false;
+  function tic(){ pedido = false; capturas(); senal(); fondoScroll(); }
+  function pedir(){ if(!pedido){ pedido = true; requestAnimationFrame(tic); } }
+  addEventListener('scroll', pedir, { passive: true });
+  var rt = null;
+  addEventListener('resize', function(){
+    clearTimeout(rt);
+    // el bus tiene medidas fijas: no hay que rehacer su senal, solo el fondo
+    rt = setTimeout(function(){ if(F.cv && F.cv.isConnected) medirFondo(); pedir(); }, 150);
+  }, { passive: true });
+
+  // El fondo espera a la fuente: si se dibuja el atlas antes, sale con la de
+  // reserva. Y <x-dc> re-renderiza al poco de cargar, asi que se vuelve a
+  // montar mientras el DOM siga cambiando.
+  function arrancar(){ montarFondo(); pedir(); }
+  (document.fonts && document.fonts.load ? document.fonts.load("12px 'Space Mono'") : Promise.resolve()).then(arrancar, arrancar);
+  var mo = new MutationObserver(pedir);
+  mo.observe(document.documentElement, { childList: true, subtree: true });
+  setTimeout(function(){ mo.disconnect(); pedir(); }, 12000);
+})();
+</script>
+<!-- ===== fin movimiento ligado al scroll ===== -->
+</body></html>
